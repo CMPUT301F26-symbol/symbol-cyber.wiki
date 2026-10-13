@@ -2,8 +2,7 @@
 
 Low-fidelity mockups of every main screen and dialog. Red numbers on each screen match its notes. Each mockup lists the user stories it covers.
 
-E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](Storyboards). Full mapping: [US-to-Screen-Traceability](US-to-Screen-Traceability).
-
+E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](Storyboards).
 ## Entrant
 
 ### E01: Welcome (first launch)
