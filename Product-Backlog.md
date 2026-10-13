@@ -2,12 +2,44 @@
 
 CMPUT 301 (F26) · Team **symbol-cyber**
 
-The authoritative backlog lives in **[GitHub Issues](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues)** — one issue per user story. This page mirrors them. Each **US #** links to its issue.
+The authoritative backlog lives in **[GitHub Issues](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues)** — one issue per user story. This page mirrors them; each **US #** links to its issue.
 
-### Legend
-- **SP** — story points (Fibonacci: 1, 2, 3, 5, 8)
-- **Risk** — technical uncertainty: **L** low · **M** medium · **H** high
-- **½** — targeted for the **[Halfway (Part 3)](https://github.com/CMPUT301F26-symbol/symbol-cyber/milestone/1)** checkpoint MVP (✓ = yes)
+## How we estimate
+
+Story points compare stories against each other — **they are not hours**. Our scale:
+
+| Points | Meaning |
+|--------|---------|
+| 1 | A few hours; no unknowns |
+| 2 | About half a day |
+| 3 | One to two days |
+| 5 | Most of a week for one person; some unknowns |
+| 8 | More than a week, or depends on a technology nobody on the team has used |
+
+(Our current stories top out at 5.)
+
+**Risk** reflects technical uncertainty, not effort:
+- **High** — relies on a technology no one on the team has used yet: push notifications, QR scanning/generation, device-based identity, or the scheduled lottery draw.
+- **Medium** — needs Firestore data structures we have not designed yet.
+- **Low** — a straightforward screen over data we already store.
+
+## Labels used on issues
+
+| Label | Meaning |
+|-------|---------|
+| `user story` | A product-backlog user story |
+| `role: entrant` / `role: campsite owner` / `role: admin` | Which actor the story is for |
+| `points: 1` … `points: 5` | Story points |
+| `risk: low` / `risk: medium` / `risk: high` | Risk level |
+| **Milestone: `Halfway (Part 3)`** | Planned for the Part 3 Halfway checkpoint (tracked as a milestone, shown as ✓ below) |
+
+## Why these stories are in the halfway release
+
+Part 3 (the Halfway checkpoint) requires roughly half the requirements working against a live Firestore connection. Our halfway set is the **shortest complete path through the core lottery flow**: a device-identified user registers a campsite, lists it in a lottery, other entrants find it (by search or by scanning its QR code), join the waiting list, the system draws winners, and winners are notified and can confirm or decline. Everything else — reservation history, CSV export, cancellations, ratings, messaging, and most admin moderation — comes after the checkpoint.
+
+---
+
+**Table legend:** **SP** = story points · **Risk** = L/M/H · **½** = in the [Halfway (Part 3)](https://github.com/CMPUT301F26-symbol/symbol-cyber/milestone/1) milestone (✓ = yes).
 
 ## Entrant (US 01)
 
