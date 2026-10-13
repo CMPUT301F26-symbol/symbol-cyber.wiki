@@ -1,29 +1,101 @@
-<html><head></head><body><h1><span>CRC Cards - Object-Oriented Analysis</span></h1><h2><span>1. Overview</span></h2><p><span>This page contains the Class-Responsibility-Collaborator (CRC) cards for our CMPUT 301 project.</span></p><p><span>CRC cards identify the main classes in our application, their responsibilities, and how they interact with other classes.</span></p><p><span>Each card includes:</span></p><ul><li><p><strong><span>Class Name:</span></strong><span> The name of the class.</span></p></li><li><p><strong><span>Responsibilities:</span></strong><span> The actions the class performs.</span></p></li><li><p><strong><span>Collaborators:</span></strong><span> Other classes it interacts with.</span></p></li><li><p><strong><span>Parent Class:</span></strong><span> The class it inherits from, if applicable.</span></p></li><li><p><strong><span>Related User Stories:</span></strong><span> The user stories supported by the class.</span></p></li></ul><h2><span>2. CRC Cards</span></h2><p><span>The following cards are examples of the proposed domain classes. They must be reviewed against the project's user stories.</span></p><h3><span>CRC Card 1: Entrant</span></h3><p><strong><span>Class Name:</span></strong><span> Entrant</span></p><p><strong><span>Parent Class:</span></strong><span> None</span></p>
-Responsibilities | Collaborators
--- | --
-Manage entrant profile information |  
-Join a campsite waiting list | WaitingList
-Leave a campsite waiting list | WaitingList
-Check waiting list participation | WaitingList
+# CRC Cards - Object-Oriented Analysis
 
-<p><span>All user stories from the project description must be represented by at least one class.</span></p><h2><span>4. Consistency Verification</span></h2><p><span>Each CRC card should have the following:</span></p><ul><li><p><span>Every important domain class has a CRC card.</span></p></li><li><p><span>Each card has responsibilities and collaborators.</span></p></li><li><p><span>Parent classes are identified where applicable.</span></p></li><li><p><span>Responsibilities describe actions rather than attributes.</span></p></li><li><p><span>Collaborator relationships are consistent across cards.</span></p></li><li><p><span>Every user story is supported by at least one class.</span></p></li><li><p><span>Class names and user story numbers agree with the Product Backlog and UI Mockups.</span></p></li></ul><h2><span>5. Team Responsibility</span></h2><p><strong><span>Assigned Member:</span></strong><span> Noor Alam</span></p><p><strong><span>Deliverable:</span></strong><span> Object-Oriented Analysis (CRC Cards)</span></p><p><strong><span>Status:</span></strong><span> [To Do / In Progress / Complete]</span></p><p><strong><span>Last Updated:</span></strong><span> [Date]</span></p></body></html>
+[[Home|Return to Wiki Home]]
 
+## 1. Overview
 
-  | WaitingList
--- | --
-Leave a campsite waiting list | WaitingList
-Check waiting list participation | WaitingList
+This page contains the Class-Responsibility-Collaborator (CRC) cards for our CMPUT 301 project.
 
-<p><span>All user stories from the project description must be represented by at least one class.</span></p><h2><span>4. Consistency Verification</span></h2><p><span>Each CRC card should have the following:</span></p><ul data-spread="false"><li><p><span>Every important domain class has a CRC card.</span></p></li><li><p><span>Each card has responsibilities and collaborators.</span></p></li><li><p><span>Parent classes are identified where applicable.</span></p></li><li><p><span>Responsibilities describe actions rather than attributes.</span></p></li><li><p><span>Collaborator relationships are consistent across cards.</span></p></li><li><p><span>Every user story is supported by at least one class.</span></p></li><li><p><span>Class names and user story numbers agree with the Product Backlog and UI Mockups.</span></p></li></ul><h2><span>5. Team Responsibility</span></h2><p><strong><span>Assigned Member:</span></strong><span> Noor Alam</span></p><p><strong><span>Deliverable:</span></strong><span> Object-Oriented Analysis (CRC Cards)</span></p><p><strong><span>Status:</span></strong><span> [To Do / In Progress / Complete]</span></p><p><strong><span>Last Updated:</span></strong><span> [Date]</span></p>
-  | WaitingList
--- | --
-Leave a campsite waiting list | WaitingList
-Check waiting list participation | WaitingList
+CRC cards identify the main classes in our application, their responsibilities, and how they interact with other classes.
 
-<p><span>All user stories from the project description must be represented by at least one class.</span></p><h2><span>4. Consistency Verification</span></h2><p><span>Each CRC card should have the following:</span></p><ul data-spread="false"><li><p><span>Every important domain class has a CRC card.</span></p></li><li><p><span>Each card has responsibilities and collaborators.</span></p></li><li><p><span>Parent classes are identified where applicable.</span></p></li><li><p><span>Responsibilities describe actions rather than attributes.</span></p></li><li><p><span>Collaborator relationships are consistent across cards.</span></p></li><li><p><span>Every user story is supported by at least one class.</span></p></li><li><p><span>Class names and user story numbers agree with the Product Backlog and UI Mockups.</span></p></li></ul><h2><span>5. Team Responsibility</span></h2><p><strong><span>Assigned Member:</span></strong><span> Noor Alam</span></p><p><strong><span>Deliverable:</span></strong><span> Object-Oriented Analysis (CRC Cards)</span></p><p><strong><span>Status:</span></strong><span> [To Do / In Progress / Complete]</span></p><p><strong><span>Last Updated:</span></strong><span> [Date]</span></p>
-  | WaitingList
--- | --
-Leave a campsite waiting list | WaitingList
-Check waiting list participation | WaitingList
+Each card includes:
 
-<p><span>All user stories from the project description must be represented by at least one class.</span></p><h2><span>4. Consistency Verification</span></h2><p><span>Each CRC card should have the following:</span></p><ul data-spread="false"><li><p><span>Every important domain class has a CRC card.</span></p></li><li><p><span>Each card has responsibilities and collaborators.</span></p></li><li><p><span>Parent classes are identified where applicable.</span></p></li><li><p><span>Responsibilities describe actions rather than attributes.</span></p></li><li><p><span>Collaborator relationships are consistent across cards.</span></p></li><li><p><span>Every user story is supported by at least one class.</span></p></li><li><p><span>Class names and user story numbers agree with the Product Backlog and UI Mockups.</span></p></li></ul><h2><span>5. Team Responsibility</span></h2><p><strong><span>Assigned Member:</span></strong><span> Noor Alam</span></p><p><strong><span>Deliverable:</span></strong><span> Object-Oriented Analysis (CRC Cards)</span></p><p><strong><span>Status:</span></strong><span> [To Do / In Progress / Complete]</span></p><p><strong><span>Last Updated:</span></strong><span> [Date]</span></p>
+- **Class Name:** The name of the class.
+- **Responsibilities:** The actions the class performs.
+- **Collaborators:** Other classes it interacts with.
+- **Parent Class:** The class it inherits from, if applicable.
+- **Related User Stories:** The user stories supported by the class.
+
+## 2. CRC Cards
+
+**Important:** The cards below are draft examples. Noor should check all class names, responsibilities, collaborators, and user story references against the official project specification before submission.
+
+### CRC Card 1: Entrant
+
+**Class Name:** Entrant
+
+**Parent Class:** None
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Manage entrant profile information | |
+| Join a campsite waiting list | WaitingList |
+| Leave a campsite waiting list | WaitingList |
+| Check waiting list participation | WaitingList |
+
+**Related User Stories:** Add applicable user story numbers
+
+### CRC Card 2: WaitingList
+
+**Class Name:** WaitingList
+
+**Parent Class:** None
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Add entrants to a waiting list | Entrant |
+| Remove entrants from a waiting list | Entrant |
+| Maintain a list of interested entrants | Entrant |
+| Provide eligible entrants for lottery selection | Lottery |
+
+**Related User Stories:** Add applicable user story numbers
+
+### CRC Card 3: Lottery
+
+**Class Name:** Lottery
+
+**Parent Class:** None
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Perform random entrant selection | WaitingList |
+| Determine selected entrants | WaitingList |
+| Provide lottery selection results | WaitingList |
+
+**Related User Stories:** Add applicable user story numbers
+
+<!-- Add further CRC card sections here once the main domain classes have been identified. -->
+
+## 3. User Story Coverage
+
+The following table maps user stories to their supporting classes.
+
+| User Story | Supporting Class(es) |
+| --- | --- |
+| Add US number | Add class name(s) |
+| Add US number | Add class name(s) |
+| Add US number | Add class name(s) |
+
+All user stories from the project description must be represented by at least one class. Add more rows as needed.
+
+## 4. Consistency Verification
+
+Check the following before submission:
+
+- [ ] Every important domain class has a CRC card.
+- [ ] Each card specifies responsibilities and collaborators.
+- [ ] Parent classes are identified where applicable.
+- [ ] Responsibilities describe actions rather than attributes.
+- [ ] Collaborator relationships are consistent across cards.
+- [ ] Every user story is supported by at least one class.
+- [ ] Class names and user story numbers agree with the Product Backlog and UI Mockups.
+
+## 5. Team Responsibility
+
+**Assigned Member:** Noor Alam
+
+**Deliverable:** Object-Oriented Analysis (CRC Cards)
+
+**Status:** Update status
+
+**Last Updated:** Add date
