@@ -20,6 +20,14 @@ Each card includes:
 
 **Important:** The cards below are draft examples. Noor should check all class names, responsibilities, collaborators, and user story references against the official project specification before submission.
 
+<img width="859" height="439" alt="Screenshot 2026-10-13 at 5 23 57 PM" src="https://github.com/user-attachments/assets/b0a6a02b-0172-403c-95af-fbaee15eb8e0" />
+
+
+<img width="859" height="439" alt="Screenshot 2026-10-13 at 5 24 25 PM" src="https://github.com/user-attachments/assets/ec7a3d8f-790c-4ee8-a45b-95813313397a" />
+
+<img width="859" height="439" alt="Screenshot 2026-10-13 at 5 25 33 PM" src="https://github.com/user-attachments/assets/6a8aaa7f-63cb-494f-9d0a-dadba808bc82" />
+
+
 ### CRC Card 1: Entrant
 
 **Class Name:** Entrant
