@@ -152,3 +152,161 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 2. Back returns to the previous screen.
 
 **Covers:** US 01.11.01
+
+## Campsite Owner
+
+### O01: My Campsites
+
+![O01](images/ui/mockups/O01-my-campsites.png)
+
+1. Shows the current role. Tapping it switches role, the same as the mode switch on Profile. (US 03.11.01)
+2. One card per campsite this owner has, with publish status and lottery status. Tapping a card opens O03. (US 02.03.01, US 02.01.04)
+3. Register campsite opens the campsite form (O02). (US 02.01.01)
+
+**Covers:** US 03.11.01, US 02.03.01, US 02.01.04, US 02.01.01
+
+### O02: Register / Edit Campsite
+
+![O02](images/ui/mockups/O02-campsite-form.png)
+
+1. Name and description of amenities. Both are required. (US 02.01.02)
+2. Maximum occupancy and price per night. (US 02.01.02)
+3. Map where the owner drops a pin for the campsite location (geolocation feature). (US 02.01.02)
+4. Tags, used by entrant search. (US 02.01.02)
+5. Optional promotional image (image upload feature). (US 02.01.02)
+6. Rules and cancellation policy that entrants must accept before booking. (US 02.11.01)
+7. Publish saves the campsite and generates its QR code, then opens O03. The same screen, pre-filled, is used for edits (button reads Save). (US 02.01.01, US 02.01.03)
+
+**Covers:** US 02.01.02, US 02.11.01, US 02.01.01, US 02.01.03
+
+### O03: Owner Campsite Details
+
+![O03](images/ui/mockups/O03-owner-details.png)
+
+1. The campsite as saved. Edit reopens the form (O02) pre-filled. (US 02.01.04, US 02.01.03)
+2. Unique QR code generated automatically on publish. The owner can save or share it for posters. (US 02.02.01)
+3. Calendar of the dates that are already booked for this campsite. (US 02.06.01)
+4. Create lottery opens the lottery form (O04). (US 02.04.01)
+5. View reservations opens Bookings (O06). (US 02.07.01)
+
+**Covers:** US 02.01.04, US 02.01.03, US 02.02.01, US 02.06.01, US 02.04.01, US 02.07.01
+
+### O04: Create / Edit Lottery
+
+![O04](images/ui/mockups/O04-lottery-form.png)
+
+1. One or more of the owner's campsites can be in the same lottery. (US 02.04.01, US 02.04.02)
+2. Registration period: when entrants can join the waiting list. (US 02.04.03)
+3. Booking period: the dates winners can reserve. Must start after registration ends. (US 02.04.04)
+4. Number of winners the draw will pick. (US 02.04.05)
+5. Optional waiting-list capacity. Blank means no limit; when full, Join is disabled for entrants. (US 02.04.07)
+6. Reminder that winners are drawn automatically when registration closes; there is no draw button. (US 02.05.01)
+7. Publish makes the lottery visible to entrants. Opening an existing lottery shows the same form pre-filled; editing is locked after the draw. (US 02.04.01, US 02.04.06)
+
+**Covers:** US 02.04.01, US 02.04.02, US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07, US 02.05.01, US 02.04.06
+
+### O05: Lottery Dashboard
+
+![O05](images/ui/mockups/O05-lottery-dashboard.png)
+
+1. Lottery status and the time of the automatic draw. (US 02.05.01)
+2. Number of entrants (against the cap) and number of winners. (US 02.09.01)
+3. Waitlist tab lists who joined and when. Sent tab lists notifications this owner sent (O07). (US 02.09.01, US 02.10.02)
+4. Notify waitlist opens the message dialog (O07). (US 02.10.01)
+5. Edit reopens the lottery form (O04); disabled after the draw. (US 02.04.06)
+
+**Covers:** US 02.05.01, US 02.09.01, US 02.10.02, US 02.10.01, US 02.04.06
+
+### O06: Bookings
+
+![O06](images/ui/mockups/O06-bookings.png)
+
+1. Active, Past and Cancelled tabs. Cancelled includes reservations cancelled by the entrant or rejected by the owner. (US 02.07.01, US 02.07.02, US 02.07.03)
+2. Each reservation shows the entrant, campsite and dates. (US 02.07.01)
+3. Message opens the message dialog (O09). (US 02.12.01)
+4. Reject opens the reject dialog (O08). (US 02.08.01)
+
+**Covers:** US 02.07.01, US 02.07.02, US 02.07.03, US 02.12.01, US 02.08.01
+
+### O07: Notify Waitlist
+
+![O07](images/ui/mockups/O07-notify.png)
+
+1. Sent tab: every notification this owner has sent, with date. (US 02.10.02)
+2. The message goes to everyone on this lottery's waiting list. Entrants who opted out still see it in Alerts. (US 02.10.01)
+3. Send delivers it and adds it to the Sent list and the admin notification log. (US 02.10.01)
+
+**Covers:** US 02.10.02, US 02.10.01
+
+### O08: Reject Reservation
+
+![O08](images/ui/mockups/O08-reject.png)
+
+1. Which reservation is being rejected. (US 02.08.01)
+2. Reason, sent to the entrant (for example a forest-fire warning). (US 02.08.01)
+3. Reject frees the dates, notifies the entrant, and moves the reservation to the Cancelled tab. (US 02.08.01, US 02.07.03)
+
+**Covers:** US 02.08.01, US 02.07.03
+
+### O09: Message Entrant
+
+![O09](images/ui/mockups/O09-message.png)
+
+1. The message goes only to the entrant on this reservation. (US 02.12.01)
+2. Send delivers it to the entrant's Alerts and records it in the admin message log. (US 02.12.01, US 03.12.01)
+
+**Covers:** US 02.12.01, US 03.12.01
+
+## Admin
+
+### A01: Admin: Campsites
+
+![A01](images/ui/mockups/A01-admin-campsites.png)
+
+1. Shows the admin role. The same profile can switch back to Entrant or Owner. (US 03.11.01)
+2. Search across all campsites from all owners. (US 03.04.01)
+3. Every campsite in the app, with its owner. (US 03.04.01)
+4. Delete opens the confirm dialog (A05). (US 03.01.01)
+5. Tabs for the other admin views: Profiles (A02), Images (A03), Logs (A04). (US 03.05.01, US 03.06.01, US 03.08.01)
+
+**Covers:** US 03.11.01, US 03.04.01, US 03.01.01, US 03.05.01, US 03.06.01, US 03.08.01
+
+### A02: Admin: Profiles
+
+![A02](images/ui/mockups/A02-admin-profiles.png)
+
+1. Filter by All, Entrants or Owners. (US 03.05.01)
+2. Every profile in the app with its role. (US 03.05.01)
+3. Remove deletes the profile after a confirmation. (US 03.02.01)
+4. Remove owner deletes an owner who breaks policy, together with their campsites and lotteries. (US 03.07.01)
+
+**Covers:** US 03.05.01, US 03.02.01, US 03.07.01
+
+### A03: Admin: Images
+
+![A03](images/ui/mockups/A03-admin-images.png)
+
+1. Filter by All, Campsite images or Profile photos. (US 03.06.01)
+2. Grid of every uploaded image. (US 03.06.01)
+3. Remove deletes the selected image; the campsite or profile then shows a placeholder. (US 03.03.01)
+
+**Covers:** US 03.06.01, US 03.03.01
+
+### A04: Admin: Logs
+
+![A04](images/ui/mockups/A04-admin-logs.png)
+
+1. Notifications tab (system and owner broadcasts) and Messages tab (owner to entrant). (US 03.08.01, US 03.12.01)
+2. Each entry shows sender, recipient, text and time. (US 03.08.01, US 03.12.01)
+
+**Covers:** US 03.08.01, US 03.12.01
+
+### A05: Admin: Remove Campsite
+
+![A05](images/ui/mockups/A05-admin-remove.png)
+
+1. Lists what is deleted: the listing, its lotteries, QR code and images. (US 03.01.01)
+2. The owner and entrants on the waiting list are notified. (US 03.01.01)
+3. Remove deletes the campsite and returns to the list. (US 03.01.01)
+
+**Covers:** US 03.01.01
