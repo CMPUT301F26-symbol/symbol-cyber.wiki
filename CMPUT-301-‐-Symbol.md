@@ -3,8 +3,8 @@
 Welcome to our team project wiki. This wiki contains the planning and design deliverables for our CMPUT 301 project Symbol
 
 **Submission deadline:** October 20, 2026, at 5:00 PM  
-**Repository:** Add repository URL  
-**GitHub Project board:** Add Project board URL
+**Repository:** [symbol-cyber](https://github.com/CMPUT301F26-symbol/symbol-cyber.git)
+**GitHub Project board:** [Symbol Project](https://github.com/orgs/CMPUT301F26-symbol/projects/2/views/1)
 
 ## 1. Wiki Navigation
 
