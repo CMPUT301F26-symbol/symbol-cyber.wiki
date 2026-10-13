@@ -2,7 +2,7 @@
 Deliverable | Wiki Page | Description
 -- | -- | --
 Product Backlog | [[Product Backlog]] | User stories, acceptance criteria, story points, risk levels, and halfway checkpoint planning
-| UI Mockups and Storyboards | [UI Mockups](UI-Mockups) · [Storyboards](Storyboards) | Application screen designs and user navigation flows |
+UI Mockups and Storyboards | [UI Mockups](UI-Mockups) · [Storyboards](Storyboards) | Application screen designs and user navigation flows 
 CRC Cards | [[CRC Cards]] | Object-oriented analysis covering classes, responsibilities, and collaborators
 Tool Use | [[Tool Use]] | GitHub workflow, repository organization, and contribution tracking
 
