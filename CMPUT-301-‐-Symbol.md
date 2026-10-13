@@ -1,9 +1,120 @@
-<html><head></head><body><h1><span>CMPUT 301 - Team Project</span></h1><h2><span>Project Part 2: Preparation</span></h2><p><span>Welcome to our team's project wiki. This wiki contains the planning and design documentation for Part 2 of our CMPUT 301 project.</span></p><p><span>Our goal is to organize the product backlog, design the application's user interface, identify the main object-oriented classes, and track team contributions through GitHub.</span></p><p><strong><span>Project Deadline:</span></strong><span> October 20, 2026, at 5:00 PM</span></p><p><strong><span>GitHub Repository:</span></strong><span> [Insert repository URL]</span></p><p><strong><span>GitHub Project Board:</span></strong><span> [Insert Project Board URL]</span></p><div><hr></div><h2><span>1. Project Documentation</span></h2><p><span>The project is divided into four main deliverables. Each deliverable has a dedicated wiki page.</span></p>
-Deliverable | Wiki Page | Description
--- | -- | --
-Product Backlog | [[Product Backlog]] | User stories, acceptance criteria, story points, risk levels, and halfway checkpoint planning
-UI Mockups and Storyboards | [[UI Mockups]] · [[Storyboards]] | Application screen designs and user navigation flows 
-CRC Cards | [[CRC Cards]] | Object-oriented analysis covering classes, responsibilities, and collaborators
-Tool Use | [[Tool Use]] | GitHub workflow, repository organization, and contribution tracking
+# CMPUT 301 - Symbol
 
-<h2><span>6. Repository and Collaboration Guidelines</span></h2><p><span>To ensure consistent collaboration, all team members must:</span></p><ol start="1"><li><p><span>Make commits or wiki edits using their own GitHub accounts.</span></p></li><li><p><span>Have at least one assigned issue on the GitHub Project board.</span></p></li><li><p><span>Keep issue statuses updated.</span></p></li><li><p><span>Review shared documentation for consistency.</span></p></li><li><p><span>Avoid force-pushing or rebasing shared branches.</span></p></li><li><p><span>Ensure their contributions are visible before the submission deadline.</span></p></li></ol><h3><span>Submission Requirements</span></h3><p><span>All four deliverables must be available in the team's GitHub repository and wiki by October 20, 2026, at 5:00 PM.</span></p><p><span>The backlog, mockups, and CRC cards must use consistent user story references.</span></p><h2><span>7. Meeting Notes and Action Items</span></h2><p><strong><span>Next Meeting:</span></strong><span> October 13 or 14, 2026</span></p><p><strong><span>Issues Identified:</span></strong></p><ul><li><p><span>[Add issues identified during the meeting]</span></p></li></ul><p><strong><span>Required Changes:</span></strong></p><ul><li><p><span>[Add fixes requested by the instructor]</span></p></li></ul><p><strong><span>Assigned Follow-up Tasks:</span></strong></p><ul><li><p><span>[Team member] - [Task] - [Target completion date]</span></p></li></ul><div><hr></div><p><em><span>Wiki Structure and Tool Use maintained by Dean Elbery.</span></em></p></body></html>
+Welcome to our team project wiki. This wiki contains the planning and design deliverables for our CMPUT 301 project Symbol
+
+**Submission deadline:** October 20, 2026, at 5:00 PM  
+**Repository:** Add repository URL  
+**GitHub Project board:** Add Project board URL
+
+## 1. Wiki Navigation
+
+- [[Product-Backlog|Product Backlog]] - GitHub Issues for user stories, acceptance criteria, estimates, risks, and halfway checkpoint planning.
+- [[UI-Mockups-and-Storyboards|UI Mockups and Storyboards]] - Annotated screen designs, labelled transitions, and user flows.
+- [[CRC-Cards|CRC Cards]] - Domain classes, responsibilities, collaborators, and user story coverage.
+- [[Tool-Use|Tool Use]] - Repository organization, GitHub workflow, and contribution tracking.
+
+## 2. Team Members and Responsibilities
+
+| Team Member | Assigned Responsibility | Work Owned |
+| --- | --- | --- |
+| Fahad Khan | Product Backlog | Issues, Project board, backlog wiki summary |
+| Amr Soliman | Product Backlog | Issues, Project board, backlog wiki summary |
+| Aalok Mishra | UI Mockups and Storyboards | Screen mockups, flows, labelled transitions, PNGs in wiki |
+| Abhishek Mishra | UI Mockups and Storyboards | Screen mockups, flows, labelled transitions, PNGs in wiki |
+| Noor Alam | CRC Cards | Domain-class CRC cards and consistency checks |
+| Dean Elbery | Wiki Structure and Tool Use | Wiki home and navigation, README, `.gitignore`, contribution and issue checks |
+
+All team members are expected to review one another's work and make their own contributions visible in GitHub.
+
+## 3. Deliverable Requirements
+
+### 3.1 Product Backlog
+
+**Owners:** Fahad Khan and Amr Soliman
+
+- Create one GitHub Issue for each required user story.
+- Include the story number, original description, explanation in your own words, acceptance criteria, story points, and risk level.
+- Mark stories planned for the halfway checkpoint (Part 3, November 6).
+- Put every issue on the GitHub Project board.
+- Provide a wiki summary listing each story's number, points, risk, and halfway status.
+
+### 3.2 UI Mockups and Storyboards
+
+**Owners:** Aalok Mishra and Abhishek Mishra
+
+- Create mockups of the main screens and major dialogs.
+- Label screens with the user story numbers they cover.
+- Label **every storyboard transition arrow** with the action that causes it.
+- Cover the main flows for entrants, campsite owners, and administrators.
+- Embed mockups and storyboards directly in the wiki as PNG images, not external design links.
+- Provide a user-story-to-screen mapping.
+
+### 3.3 CRC Cards
+
+**Owner:** Noor Alam
+
+- Create one card for each important anticipated domain class.
+- State its class name, responsibilities, collaborators, and parent class where applicable.
+- Describe class actions rather than just listing fields.
+- Check collaborator relationships for consistency.
+- Ensure every user story is supported by at least one class.
+
+See [[CRC-Cards|CRC Cards]] for the working template and cards.
+
+### 3.4 Wiki Structure and Tool Use
+
+**Owner:** Dean Elbery
+
+- Maintain this home page and navigation links to all four deliverables.
+- Check the README and `.gitignore`.
+- Verify every member has commits or wiki edits under their **own** GitHub account.
+- Verify every member has at least one assigned issue on the GitHub Project board and keeps its status updated.
+- Ensure the README discloses AI tool use and an approximate amount **if AI was used**.
+- Confirm shared branches are not force-pushed or rebased.
+
+## 4. Team Progress
+
+Update these entries as the team finishes its work; they are placeholders, not verified statuses.
+
+| Deliverable | Owner(s) | Status |
+| --- | --- | --- |
+| Product Backlog | Fahad, Amr | Update status |
+| UI Mockups and Storyboards | Aalok, Abhishek | Update status |
+| CRC Cards | Noor | Update status |
+| Wiki Structure and Tool Use | Dean | Update status |
+
+## 5. Important Dates
+
+| Event | Deadline |
+| --- | --- |
+| In-lab team meeting | October 13 or 14, 2026 (regular lab section) |
+| Project Part 2 submission | **October 20, 2026, 5:00 PM** |
+| Individual peer review on Canvas | **October 21, 2026, 5:00 PM** |
+
+All final Part 2 materials must be in the team GitHub repository and wiki by the submission deadline.
+
+## 6. Collaboration Guidelines
+
+- Each person commits or edits the wiki from their own GitHub account.
+- Each member has at least one assigned GitHub Issue with an up-to-date board status.
+- Do not rebase or force-push shared branches.
+- Keep user story IDs consistent across the backlog, UI designs, and CRC cards.
+- Check that all four deliverable pages and embedded images render correctly in the wiki.
+
+## 7. Meeting Notes and Follow-up Actions
+
+**Meeting date:** Add date
+
+### Issues and gaps identified
+
+- Add instructor feedback here.
+
+### Follow-up assignments
+
+| Fix or action | Assigned member | Target date | Status |
+| --- | --- | --- | --- |
+| Add action | Add member | Add date | To do |
+
+---
+
+*Wiki structure and tool-use coordination: Dean Elbery.*
