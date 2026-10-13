@@ -6,8 +6,6 @@
 
 This page contains the Class-Responsibility-Collaborator (CRC) cards for our CMPUT 301 project.
 
-CRC cards identify the main classes in our application, their responsibilities, and how they interact with other classes.
-
 Each card includes:
 
 - **Class Name:** The name of the class.
@@ -17,8 +15,6 @@ Each card includes:
 - **Related User Stories:** The user stories supported by the class.
 
 ## 2. CRC Cards
-
-**Important:** The cards below are draft examples. Noor should check all class names, responsibilities, collaborators, and user story references against the official project specification before submission.
 
 <img width="859" height="439" alt="Screenshot 2026-10-13 at 5 23 57 PM" src="https://github.com/user-attachments/assets/b0a6a02b-0172-403c-95af-fbaee15eb8e0" />
 
