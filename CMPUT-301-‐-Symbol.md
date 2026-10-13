@@ -9,7 +9,7 @@ Welcome to our team project wiki. This wiki contains the planning and design del
 ## 1. Wiki Navigation
 
 - [[Product-Backlog|Product Backlog]] - GitHub Issues for user stories, acceptance criteria, estimates, risks, and halfway checkpoint planning.
-- [[UI-Mockups-and-Storyboards|UI Mockups and Storyboards]] - Annotated screen designs, labelled transitions, and user flows.
+- | [[UI Mockups]] · [[Storyboards]] |  - Annotated screen designs, labelled transitions, and user flows.
 - [[CRC-Cards|CRC Cards]] - Domain classes, responsibilities, collaborators, and user story coverage.
 - [[Tool-Use|Tool Use]] - Repository organization, GitHub workflow, and contribution tracking.
 
