@@ -23,6 +23,12 @@ Each card includes:
 
 <img width="859" height="439" alt="Screenshot 2026-10-13 at 5 25 33 PM" src="https://github.com/user-attachments/assets/6a8aaa7f-63cb-494f-9d0a-dadba808bc82" />
 
+<img width="865" height="439" alt="Screenshot 2026-10-13 at 6 03 34 PM" src="https://github.com/user-attachments/assets/7a3891b8-dfb0-45e9-b7dd-135bbd1c43ff" />
+
+<img width="840" height="433" alt="Screenshot 2026-10-13 at 6 09 56 PM" src="https://github.com/user-attachments/assets/3889f3ee-4464-4d34-8abe-0f57e2f0ca89" />
+
+
+
 
 ### CRC Card 1: Entrant
 
