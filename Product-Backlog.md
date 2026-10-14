@@ -19,9 +19,9 @@ Story points compare stories against each other — **they are not hours**. Our 
 (Our current stories top out at 5.)
 
 **Risk** reflects technical uncertainty, not effort:
-- **High** — relies on a technology no one on the team has used yet: push notifications, QR scanning/generation, device-based identity, or the scheduled lottery draw.
-- **Medium** — needs Firestore data structures we have not designed yet.
-- **Low** — a straightforward screen over data we already store.
+- **High**: relies on a technology no one on the team has used yet: push notifications, QR scanning/generation, device-based identity, or the scheduled lottery draw.
+- **Medium**: needs Firestore data structures we have not designed yet.
+- **Low**: a straightforward screen over data we already store.
 
 ## Labels used on issues
 
