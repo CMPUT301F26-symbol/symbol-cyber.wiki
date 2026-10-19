@@ -2,8 +2,21 @@
 
 Low-fidelity mockups of every main screen and dialog. Red numbers on each screen match its notes. Each mockup lists the user stories it covers.
 
-E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](Storyboards).
+E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](Storyboards). Full mapping: [US-to-Screen-Traceability](US-to-Screen-Traceability).
+
 ## Entrant
+
+### E00: Sign In
+
+![E00](images/ui/mockups/E00-sign-in.png)
+
+1. Email and password fields. Email must be a valid address; password is hidden as it is typed. (Added by the team; not in the current user stories.)
+2. Forgot password sends a reset link to the email.
+3. Sign in checks the email and password and opens the home screen for the account's role: Explore (E02) for entrants, My Campsites (O01) for owners, Admin (A01) for admins. (US 02.03.01, US 03.11.01)
+4. Create account opens Welcome (E01) to make a new profile. (US 01.07.03)
+5. Continue with this device signs in by device ID with no username or password, as the spec requires. (US 01.09.01)
+
+**Covers:** US 02.03.01, US 03.11.01, US 01.07.03, US 01.09.01
 
 ### E01: Welcome (first launch)
 
@@ -25,7 +38,7 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 3. List shows only campsites that match the search and filters. An empty result shows a "no campsites found" message. (US 01.01.03)
 4. Each card shows name, location, maximum occupancy and rating. Tapping a card opens Campsite Details (E05). (US 01.01.04, US 01.01.05)
 5. Lottery status on the card, so entrants can spot campsites with an open lottery. Campsites without a lottery are still listed. (US 01.01.06)
-6. Bottom navigation: Scan opens the QR scanner (E04), Trips shows reservations (E09), Alerts shows notifications (E06), Profile opens E12. (US 01.12.01, US 01.06.01, US 01.03.01)
+6. Bottom navigation: Scan opens the QR scanner (E04), Reservations opens My Reservations (E09), Notifications opens Notifications (E06), Profile opens E12. (US 01.12.01, US 01.06.01, US 01.03.01)
 
 **Covers:** US 01.01.01, US 01.01.02, US 01.01.03, US 01.01.04, US 01.01.05, US 01.01.06, US 01.12.01, US 01.06.01, US 01.03.01
 
@@ -59,19 +72,19 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 3. Amenities and tags from the owner's description. (US 01.01.05)
 4. Map with the location pin the owner set (geolocation feature). (US 01.01.05)
 5. Lottery card: registration close date, number of entrants and winners. Only shown when the campsite has an active lottery. (US 01.01.06)
-6. Join Waiting List adds the entrant to the lottery. After joining, the button changes to Leave Waiting List. Disabled if registration is closed or the waitlist is full. (US 01.02.01, US 01.02.02)
+6. Join Waiting List adds the entrant to the lottery. After joining, the button changes to Leave Waiting List. Disabled if registration is closed or the waiting list is full. (US 01.02.01, US 01.02.02)
 7. Rules and cancellation policy. The entrant must accept these again before booking (E07). (US 02.11.01)
 
 **Covers:** US 01.01.05, US 01.01.06, US 01.02.01, US 01.02.02, US 02.11.01
 
-### E06: Alerts
+### E06: Notifications
 
 ![E06](images/ui/mockups/E06-alerts.png)
 
 1. Win notification after the automatic draw. Tapping it opens Book (E07). (US 01.03.01)
 2. Lose notification, information only. (US 01.03.02)
 3. Reservation and cancellation confirmations arrive here too. (US 01.05.01, US 01.07.02)
-4. Messages from owners: a rejected reservation with its reason, waitlist announcements, and direct messages. (US 02.08.01, US 02.10.01, US 02.12.01)
+4. Messages from owners: a rejected reservation with its reason, waiting list announcements, and direct messages. (US 02.08.01, US 02.10.01, US 02.12.01)
 5. Opt-out is on Profile (E12). When off, nothing is pushed to the phone, but items still appear in this list. (US 01.10.01)
 
 **Covers:** US 01.03.01, US 01.03.02, US 01.05.01, US 01.07.02, US 02.08.01, US 02.10.01, US 02.12.01, US 01.10.01
@@ -93,13 +106,13 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 
 ![E08](images/ui/mockups/E08-confirmed.png)
 
-1. Summary of the reservation: campsite, dates, guests and total. The same confirmation is sent to Alerts. (US 01.05.01)
+1. Summary of the reservation: campsite, dates, guests and total. The same confirmation is sent to Notifications. (US 01.05.01)
 2. Download CSV saves the reservation details as a .csv file. (US 01.05.02)
-3. View my trips opens My Trips (E09). (US 01.06.01)
+3. View my reservations opens My Reservations (E09). (US 01.06.01)
 
 **Covers:** US 01.05.01, US 01.05.02, US 01.06.01
 
-### E09: My Trips
+### E09: My Reservations
 
 ![E09](images/ui/mockups/E09-trips.png)
 
@@ -116,7 +129,7 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 
 1. Dialog states the refund rule from the campsite's cancellation policy. (US 01.07.01)
 2. Confirming sets the reservation to cancelled and frees the dates for others. (US 01.07.01)
-3. A message confirms it; a confirmation and CSV are also sent to Alerts. (US 01.07.02)
+3. A message confirms it; a confirmation and CSV are also sent to Notifications. (US 01.07.02)
 
 **Covers:** US 01.07.01, US 01.07.02
 
@@ -140,7 +153,7 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 4. Notifications toggle. Off means the user opts out of push notifications. (US 01.10.01)
 5. Mode switch between Entrant and Owner. Admin only appears for admin profiles, so one admin profile can act as all three. (US 03.11.01)
 6. Opens App Policy and Guidelines (E13). (US 01.11.01)
-7. Delete profile asks for confirmation, then removes the profile and its waitlist entries and returns to Welcome (E01). (US 01.08.01)
+7. Delete profile asks for confirmation, then removes the profile and its waiting list entries and returns to Welcome (E01). (US 01.08.01)
 
 **Covers:** US 01.07.03, US 01.09.01, US 01.10.01, US 03.11.01, US 01.11.01, US 01.08.01
 
@@ -187,7 +200,7 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 2. Unique QR code generated automatically on publish. The owner can save or share it for posters. (US 02.02.01)
 3. Calendar of the dates that are already booked for this campsite. (US 02.06.01)
 4. Create lottery opens the lottery form (O04). (US 02.04.01)
-5. View reservations opens Bookings (O06). (US 02.07.01)
+5. View reservations opens Reservations (O06). (US 02.07.01)
 
 **Covers:** US 02.01.04, US 02.01.03, US 02.02.01, US 02.06.01, US 02.04.01, US 02.07.01
 
@@ -211,13 +224,13 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 
 1. Lottery status and the time of the automatic draw. (US 02.05.01)
 2. Number of entrants (against the cap) and number of winners. (US 02.09.01)
-3. Waitlist tab lists who joined and when. Sent tab lists notifications this owner sent (O07). (US 02.09.01, US 02.10.02)
-4. Notify waitlist opens the message dialog (O07). (US 02.10.01)
+3. Waiting List tab lists who joined and when. Sent tab lists notifications this owner sent (O07). (US 02.09.01, US 02.10.02)
+4. Notify waiting list opens the message dialog (O07). (US 02.10.01)
 5. Edit reopens the lottery form (O04); disabled after the draw. (US 02.04.06)
 
 **Covers:** US 02.05.01, US 02.09.01, US 02.10.02, US 02.10.01, US 02.04.06
 
-### O06: Bookings
+### O06: Reservations
 
 ![O06](images/ui/mockups/O06-bookings.png)
 
@@ -228,12 +241,12 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 
 **Covers:** US 02.07.01, US 02.07.02, US 02.07.03, US 02.12.01, US 02.08.01
 
-### O07: Notify Waitlist
+### O07: Notify Waiting List
 
 ![O07](images/ui/mockups/O07-notify.png)
 
 1. Sent tab: every notification this owner has sent, with date. (US 02.10.02)
-2. The message goes to everyone on this lottery's waiting list. Entrants who opted out still see it in Alerts. (US 02.10.01)
+2. The message goes to everyone on this lottery's waiting list. Entrants who opted out still see it in Notifications. (US 02.10.01)
 3. Send delivers it and adds it to the Sent list and the admin notification log. (US 02.10.01)
 
 **Covers:** US 02.10.02, US 02.10.01
@@ -253,7 +266,7 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 ![O09](images/ui/mockups/O09-message.png)
 
 1. The message goes only to the entrant on this reservation. (US 02.12.01)
-2. Send delivers it to the entrant's Alerts and records it in the admin message log. (US 02.12.01, US 03.12.01)
+2. Send delivers it to the entrant's Notifications and records it in the admin message log. (US 02.12.01, US 03.12.01)
 
 **Covers:** US 02.12.01, US 03.12.01
 
