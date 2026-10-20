@@ -48,7 +48,7 @@ Each card includes:
 <img width="767" height="395" alt="Screenshot 2026-10-18 at 10 49 36 PM" src="https://github.com/user-attachments/assets/0c0e5e93-54d2-4618-83b3-ffb285c31242" />
 
 
-## 5. Team Responsibility
+## 3. Team Responsibility
 
 **Assigned Member:** Noor Alam
 
