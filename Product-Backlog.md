@@ -10,17 +10,17 @@ Story points compare stories against each other — **they are not hours**. Our 
 
 | Points | Meaning |
 |--------|---------|
-| 1 | A few hours; no unknowns |
-| 2 | About half a day |
-| 3 | One to two days |
-| 5 | Most of a week for one person; some unknowns |
-| 8 | More than a week, or depends on a technology nobody on the team has used |
+| 1 | A very small tasks with no unknowns|
+| 2 | A small task. Simple to implement using familiar tooks |
+| 3 | A moderate task. Involves multiple steps or some complexity |
+| 5 | A large tasks with multiple components and some unknowns |
+| 8 | A very complex and large task. Has significant uncertainty or technology the team has not used before |
 
 (Our current stories top out at 5.)
 
 **Risk** reflects technical uncertainty, not effort:
-- **High**: relies on a technology no one on the team has used yet: push notifications, QR scanning/generation, device-based identity, or the scheduled lottery draw.
-- **Medium**: needs Firestore data structures we have not designed yet.
+- **High**: relies on a technology no one on the team has used yet, such as push notifications, QR scanning/generation, device-based identity, or the scheduled lottery draw.
+- **Medium**: Requires Firestore data structures we have not designed yet.
 - **Low**: a straightforward screen over data we already store.
 
 ## Labels used on issues
