@@ -81,7 +81,7 @@ Update these entries as the team finishes its work; they are placeholders, not v
 | Product Backlog | Fahad, Amr | **Completed - Final Review**: All product backlog issues have been created and reviewed to ensure they include all required information. We are currently resolving minor formatting issues and inconsistencies on the product backlog wiki page. |
 | UI Mockups and Storyboards | Aalok, Abhishek | Update status |
 | CRC Cards | Noor | Update status |
-| Wiki Structure and Tool Use | Dean | Update status |
+| Wiki Structure and Tool Use | Dean | **Completed - Final Review:** The GitHub Wiki structure and Tool Use documentation have been completed. The wiki home page has been organized with links to all four project deliverables, and the README has been updated to include team responsibilities, collaboration guidelines, important deadlines, and AI tool usage disclosures. All six team members have been assigned at least one GitHub Issue. |
 
 ## 5. Important Dates
 
