@@ -16,15 +16,12 @@ Each card includes:
 
 ## 2. CRC Cards
 
-*CHANGE THIS*
 <img width="838" height="428" alt="Screenshot 2026-10-20 at 3 19 59 PM" src="https://github.com/user-attachments/assets/6a847e0b-8d76-4f9e-bbbb-15b531107184" />
 
 <img width="838" height="428" alt="Screenshot 2026-10-20 at 3 21 36 PM" src="https://github.com/user-attachments/assets/b4d9a44a-d03a-46dc-a3c5-6d19c8eec20a" />
 
-*CHANGE THIS*
 <img width="838" height="428" alt="Screenshot 2026-10-20 at 3 22 31 PM" src="https://github.com/user-attachments/assets/00b93e43-61c3-4fa6-9c74-dff565ee4154" />
 
-*CHANGE THIS*
 <img width="838" height="428" alt="Screenshot 2026-10-20 at 3 23 14 PM" src="https://github.com/user-attachments/assets/20fe6036-da77-42ee-b960-13c5ca7bfc96" />
 
 
@@ -38,16 +35,12 @@ Each card includes:
 
 <img width="767" height="395" alt="Screenshot 2026-10-18 at 10 47 37 PM" src="https://github.com/user-attachments/assets/c1f4e4ac-45b1-45f5-9282-5b8b4cfe81a9" />
 
-*CHANGE THIS*
 <img width="838" height="428" alt="Screenshot 2026-10-20 at 3 24 29 PM" src="https://github.com/user-attachments/assets/d7392913-7d18-4d8d-9910-27be9c12e34f" />
-
-<img width="767" height="395" alt="Screenshot 2026-10-18 at 10 48 03 PM" src="https://github.com/user-attachments/assets/9337ddd8-8e0f-4707-b326-b9b24e760697" />
 
 <img width="767" height="395" alt="Screenshot 2026-10-18 at 10 48 24 PM" src="https://github.com/user-attachments/assets/f3884368-b60b-496b-8b97-e7bccd6b3793" />
 
 <img width="767" height="395" alt="Screenshot 2026-10-18 at 10 48 40 PM" src="https://github.com/user-attachments/assets/d0a3e76b-6efa-46a0-bdf5-a9159cb6b3da" />
 
-*CHANGE THIS*
 <img width="838" height="428" alt="Screenshot 2026-10-20 at 3 25 03 PM" src="https://github.com/user-attachments/assets/b5d9c042-5392-4cda-aa80-e7ae6bad7147" />
 
 <img width="767" height="395" alt="Screenshot 2026-10-18 at 10 49 20 PM" src="https://github.com/user-attachments/assets/789ca9f7-ba1d-47ae-aa64-cc0bd1fb5c51" />
