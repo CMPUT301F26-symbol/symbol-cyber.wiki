@@ -80,11 +80,47 @@ Part 3 (the Halfway checkpoint) requires roughly half the requirements working a
 | [US 02.01.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/28) | As a campsite owner, I want to provide campsite details (name, location, amenities, max occupancy, map location, optional image, tags). | 5 | M | ✓ |
 | [US 02.01.03](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/29) | As a campsite owner, I want to update details about my campsite. | 2 | L | – |
 | [US 02.01.04](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/30) | As a campsite owner, I want to view details of my campsite. | 1 | L | ✓ |
+| [US 02.02.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/61) | As a campsite owner, I want the system to generate a unique QR code that links to the campsite details. | 5 | H | ✓ |
+| [US 02.03.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/62) | As a campsite owner, I want to view a list of my campsites. | 2 | L | ✓ |
+| [US 02.04.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/63) | As a campsite owner, I want to list my campsite in a lottery for a certain period. | 3 | M | ✓ |
+| [US 02.04.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/64) | As a campsite owner, I want to list multiple campsites in a lottery for a certain period. | 5 | H | – |
+| [US 02.04.03](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/65) | As a campsite owner, I want to set a registration period. | 2 | L | ✓ |
+| [US 02.04.04](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/66) | As a campsite owner, I want to set a booking period. | 2 | L | ✓ |
+| [US 02.04.05](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/67) | As a campsite owner, I want to set the number of lottery winners. | 2 | M | ✓ |
+| [US 02.04.06](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/68) | As a campsite owner, I want to update my campsite lottery listing. | 3 | M | – |
+| [US 02.04.07](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/69) | As a campsite owner, I want to optionally set a capacity for my lottery waitlist. | 3 | M | ✓ |
+| [US 02.05.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/70) | As a campsite owner, I want the system to automatically draw winners after the registration period ends. | 5 | H | ✓ |
+| [US 02.06.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/71) | As a campsite owner, I want to view the currently booked dates for my campsite. | 2 | L | ✓ |
+| [US 02.07.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/72) | As a campsite owner, I want to view a list of active reservations. | 2 | L | ✓ |
+| [US 02.07.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/73) | As a campsite owner, I want to view a list of past reservations. | 2 | L | – |
+| [US 02.07.03](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/74) | As a campsite owner, I want to view a list of cancelled reservations. | 2 | L | – |
+| [US 02.08.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/75) | As a campsite owner, I want to reject a reservation. | 3 | M | ✓ |
+| [US 02.09.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/76) | As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery. | 2 | L | ✓ |
+| [US 02.10.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/77) | As a campsite owner, I want to send notifications to entrants who have joined the waitlist for my campsite lottery. | 5 | H | ✓ |
+| [US 02.10.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/78) | As a campsite owner, I want to view a list of all notifications I have sent. | 2 | L | – |
+| [US 02.11.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/79) | As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation. | 2 | L | – |
+| [US 02.12.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/80) | As a campsite owner, I want to message a user who is reserving my campsite. | 5 | H | – |
+
+## Admin (US 03)
+
+| US # | Story | SP | Risk | ½ |
+|------|-------|----|------|---|
+| [US 03.01.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/81) | As an admin, I want to remove registered campsites. | 3 | M | ✓ |
+| [US 03.02.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/82) | As an admin, I want to remove profiles. | 3 | M | – |
+| [US 03.03.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/83) | As an admin, I want to remove images. | 2 | M | – |
+| [US 03.04.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/84) | As an admin, I want to browse campsites. | 2 | L | – |
+| [US 03.05.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/85) | As an admin, I want to browse profiles. | 2 | L | – |
+| [US 03.06.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/86) | As an admin, I want to browse uploaded images so I can remove them if necessary. | 3 | M | – |
+| [US 03.07.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/87) | As an admin, I want to remove campsite owners that violate app policy. | 5 | H | – |
+| [US 03.08.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/88) | As an admin, I want to review logs of all notifications. | 3 | M | – |
+| [US 03.11.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/89) | As an admin, I should be able to be a campsite owner and/or entrant with my admin profile. | 5 | H | – |
+| [US 03.12.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/90) | As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. | 3 | M | – |
 
 ## Summary
 
 | Actor | Stories | Points | Halfway (½) |
 |-------|---------|--------|-------------|
 | Entrant (US 01) | 26 | 64 | 13 |
-| Campsite Owner (US 02) | 4 | 11 | 3 |
-| **Total** | **30** | **75** | **16** |
+| Campsite Owner (US 02) | 24 | 70 | 16 |
+| Admin (US 03) | 10 | 31 | 1 |
+| **Total** | **60** | **165** | **30** |
