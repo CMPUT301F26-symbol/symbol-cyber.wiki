@@ -6,7 +6,7 @@ Each box is a screen from [UI Mockups](UI-Mockups) with its id and user stories 
 
 The entrant signs in on E00 with email and password, or continues with the device; a new user taps Create account and goes to Welcome (E01). The entrant reaches a campsite by filtering (E02 → E03 → E02 → E05) or by scanning a poster (E02 → E04 → E05). Joining flips the button to Leave. Nothing happens until registration closes; then the system draws and a notification arrives (E06). A winner opens E07 and either reserves (E08, then E09) or declines. From E09 the entrant can cancel (E10) or rate a past stay (E11).
 
-![S1](images/ui/storyboards/S1-entrant.png)
+![S1](images/ui/storyboards/S1-Entrant.png)
 
 ## S2: Profile, app policy, delete profile and switching roles
 
