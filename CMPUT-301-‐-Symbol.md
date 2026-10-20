@@ -78,7 +78,7 @@ Update these entries as the team finishes its work; they are placeholders, not v
 
 | Deliverable | Owner(s) | Status |
 | --- | --- | --- |
-| Product Backlog | Fahad, Amr | Update status |
+| Product Backlog | Fahad, Amr | We have finished the project backlog. We have also finished reviewing each of the issues and checked if it has all the required information. We are currently reviewing the formatting and some discrepancies in the product backlog page. |
 | UI Mockups and Storyboards | Aalok, Abhishek | Update status |
 | CRC Cards | Noor | Update status |
 | Wiki Structure and Tool Use | Dean | Update status |
