@@ -10,12 +10,11 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 
 ![E00](images/ui/mockups/E00-sign-in.png)
 
-1. The app reads the device ID on launch and finds the saved profile, so the user is signed in without a username or password. (US 01.09.01)
-2. The user picks a role. Entrant opens Explore (E02); Campsite Owner opens My Campsites (O01). (US 01.09.01, US 02.03.01)
-3. Admin only appears for admin profiles and opens the admin view (A01). The same profile can also continue as Entrant or Owner. (US 03.11.01)
-4. If this device has no profile yet, the user goes to Welcome (E01) to create one. (US 01.09.01)
+1. On launch the app reads the device ID and finds the saved profile. There is no username or password. (US 01.09.01)
+2. Continue with this device opens the app in the profile's current role (Explore, E02, for an entrant). Switching between Entrant, Owner and Admin is done on Profile (E12). (US 01.09.01)
+3. If this device has no profile yet, Create profile opens Welcome (E01). (US 01.09.01)
 
-**Covers:** US 01.09.01, US 02.03.01, US 03.11.01
+**Covers:** US 01.09.01
 
 
 ### E01: Welcome (first launch)
@@ -68,7 +67,7 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 ![E05](images/ui/mockups/E05-campsite-details.png)
 
 1. Promotional image uploaded by the owner. A placeholder is shown if there is none. (US 01.01.05)
-2. Name, rating, location, maximum occupancy and price per night. (US 01.01.05)
+2. Name, rating, location and maximum occupancy. (US 01.01.05)
 3. Amenities and tags from the owner's description. (US 01.01.05)
 4. Map with the location pin the owner set (geolocation feature). (US 01.01.05)
 5. Lottery card: registration close date, number of entrants and winners. Only shown when the campsite has an active lottery. (US 01.01.06)
@@ -76,6 +75,7 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 7. Rules and cancellation policy. The entrant must accept these again before booking (E07). (US 02.11.01)
 
 **Covers:** US 01.01.05, US 01.01.06, US 01.02.01, US 01.02.02, US 02.11.01
+
 
 ### E06: Notifications
 
@@ -106,11 +106,12 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 
 ![E08](images/ui/mockups/E08-confirmed.png)
 
-1. Summary of the reservation: campsite, dates, guests and total. The same confirmation is sent to Notifications. (US 01.05.01)
+1. Summary of the reservation: campsite, dates and guests. The same confirmation is sent to Notifications. (US 01.05.01)
 2. Download CSV saves the reservation details as a .csv file. (US 01.05.02)
 3. View my reservations opens My Reservations (E09). (US 01.06.01)
 
 **Covers:** US 01.05.01, US 01.05.02, US 01.06.01
+
 
 ### E09: My Reservations
 
@@ -119,19 +120,21 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 1. Active and Past tabs. Past includes completed, cancelled and rejected reservations. (US 01.06.01, US 01.06.02)
 2. Actions per reservation: Cancel opens the cancel dialog (E10), CSV downloads the reservation. (US 01.07.01, US 01.05.02)
 3. Completed stays in the Past tab have a Rate button (E11). (US 01.13.01)
-4. A reservation rejected by the owner shows its status and refund in Past. (US 02.08.01)
+4. A reservation rejected by the owner shows its status and the owner's reason in Past. (US 02.08.01)
 
 **Covers:** US 01.06.01, US 01.06.02, US 01.07.01, US 01.05.02, US 01.13.01, US 02.08.01
+
 
 ### E10: Cancel Reservation
 
 ![E10](images/ui/mockups/E10-cancel.png)
 
-1. Dialog states the refund rule from the campsite's cancellation policy. (US 01.07.01)
+1. Dialog shows the campsite's cancellation policy before the entrant confirms. (US 01.07.01)
 2. Confirming sets the reservation to cancelled and frees the dates for others. (US 01.07.01)
 3. A message confirms it; a confirmation and CSV are also sent to Notifications. (US 01.07.02)
 
 **Covers:** US 01.07.01, US 01.07.02
+
 
 ### E11: Rate Campsite
 
@@ -161,10 +164,11 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 
 ![E13](images/ui/mockups/E13-policy.png)
 
-1. Read-only page: how the lottery works, fair use, refunds, privacy (device ID) and how to report a listing. (US 01.11.01)
+1. Read-only page: how the lottery works, fair use, cancellations, privacy (device ID) and how to report a listing. (US 01.11.01)
 2. Back returns to the previous screen.
 
 **Covers:** US 01.11.01
+
 
 ## Campsite Owner
 
@@ -183,7 +187,7 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 ![O02](images/ui/mockups/O02-campsite-form.png)
 
 1. Name and description of amenities. Both are required. (US 02.01.02)
-2. Maximum occupancy and price per night. (US 02.01.02)
+2. Maximum occupancy. (US 02.01.02)
 3. Map where the owner drops a pin for the campsite location (geolocation feature). (US 02.01.02)
 4. Tags, used by entrant search. (US 02.01.02)
 5. Optional promotional image (image upload feature). (US 02.01.02)
@@ -191,6 +195,7 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 7. Publish saves the campsite and generates its QR code, then opens O03. The same screen, pre-filled, is used for edits (button reads Save). (US 02.01.01, US 02.01.03)
 
 **Covers:** US 02.01.02, US 02.11.01, US 02.01.01, US 02.01.03
+
 
 ### O03: Owner Campsite Details
 

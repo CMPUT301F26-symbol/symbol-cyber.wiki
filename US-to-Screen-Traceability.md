@@ -35,7 +35,7 @@ Every user story is shown on at least one mockup and one storyboard. Mockup ids 
 | 02.01.03 | Update campsite | O02, O03 | S3 |
 | 02.01.04 | View campsite | O01, O03 | S3 |
 | 02.02.01 | Generate unique QR code | E04, O03 | S1, S3 |
-| 02.03.01 | List my campsites | E00, O01 | S1, S3 |
+| 02.03.01 | List my campsites | O01 | S3 |
 | 02.04.01 | List campsite in lottery | O03, O04 | S3 |
 | 02.04.02 | Multi-campsite lottery | O04 | S3 |
 | 02.04.03 | Registration period | O04 | S3 |
@@ -62,14 +62,14 @@ Every user story is shown on at least one mockup and one storyboard. Mockup ids 
 | 03.06.01 | Browse images | A01, A03 | S4 |
 | 03.07.01 | Remove policy-violating owners | A02 | S4 |
 | 03.08.01 | Notification logs | A01, A04 | S4 |
-| 03.11.01 | Admin can be owner/entrant | A01, E00, E12, O01 | S1, S2, S3, S4 |
+| 03.11.01 | Admin can be owner/entrant | A01, E12, O01 | S2, S3, S4 |
 | 03.12.01 | Message logs | A04, O09 | S3, S4 |
 
 ## Reverse view: what each screen covers
 
 | Screen | Name | User stories |
 |---|---|---|
-| E00 | Sign In | 01.09.01, 02.03.01, 03.11.01 |
+| E00 | Sign In | 01.09.01 |
 | E01 | Welcome (first launch) | 01.09.01, 01.07.03, 01.11.01 |
 | E02 | Explore | 01.01.01, 01.01.02, 01.01.03, 01.01.04, 01.01.05, 01.01.06, 01.12.01, 01.06.01, 01.03.01 |
 | E03 | Filter | 01.01.02, 01.01.03 |

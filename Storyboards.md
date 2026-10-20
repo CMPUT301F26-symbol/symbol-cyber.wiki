@@ -4,13 +4,13 @@ Each box is a screen from [UI Mockups](UI-Mockups) with its id and user stories 
 
 ## S1: Entrant: find a campsite, join the waiting list, win, reserve or decline
 
-On launch the device is recognized on Sign In (E00), with no username or password; a new device goes to Welcome (E01) first. The entrant reaches a campsite by filtering (E02 → E03 → E02 → E05) or by scanning a poster (E02 → E04 → E05). Joining flips the button to Leave. Nothing happens until registration closes; then the system draws and a notification arrives (E06). A winner opens E07 and either reserves (E08, then E09) or declines. From E09 the entrant can cancel (E10) or rate a past stay (E11).
+On Sign In (E00) the device is recognized and the entrant taps Continue with this device (no username or password); a new device goes to Welcome (E01) first. The entrant reaches a campsite by filtering (E02 → E03 → E02 → E05) or by scanning a poster (E02 → E04 → E05). Joining flips the button to Leave. Nothing happens until registration closes; then the system draws and a notification arrives (E06). A winner opens E07 and either reserves (E08, then E09) or declines. From E09 the entrant can cancel (E10) or rate a past stay (E11).
 
 ![S1](images/ui/storyboards/S1-entrant.png)
 
 ## S2: Profile, app policy, delete profile and switching roles
 
-On Sign In (E00) the user picks a role: Entrant, Campsite Owner (O01) or, for admin profiles, Admin (A01). From Profile (E12) the user edits personal info, turns notifications on or off, reads the app policy (E13), deletes the profile (back to E01), or switches to Owner (O01) or Admin (A01) mode.
+From Profile (E12) the user edits personal info, turns notifications on or off, reads the app policy (E13), deletes the profile (back to E01), or switches to Owner (O01) or Admin (A01) mode.
 
 ![S2](images/ui/storyboards/S2-profile-and-roles.png)
 
