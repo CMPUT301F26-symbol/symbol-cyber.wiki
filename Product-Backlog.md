@@ -6,7 +6,7 @@ The authoritative backlog lives in **[GitHub Issues](https://github.com/CMPUT301
 
 ## How we estimate
 
-Story points compare stories against each other — **they are not hours**. Our scale:
+Story points compare stories against each other. Our scale:
 
 | Points | Meaning |
 |--------|---------|
