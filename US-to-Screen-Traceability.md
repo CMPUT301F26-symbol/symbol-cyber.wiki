@@ -23,7 +23,7 @@ Every user story is shown on at least one mockup and one storyboard. Mockup ids 
 | 01.06.02 | Past reservations | E09, E11 | S1 |
 | 01.07.01 | Cancel reservation | E09, E10 | S1 |
 | 01.07.02 | Cancellation confirmation / CSV | E06, E10 | S1 |
-| 01.07.03 | Update profile | E00, E01, E12 | S1, S2 |
+| 01.07.03 | Update profile | E01, E12 | S1, S2 |
 | 01.08.01 | Delete profile | E12 | S2 |
 | 01.09.01 | Device identification | E00, E01, E12 | S1, S2 |
 | 01.10.01 | Opt out of notifications | E06, E12 | S1, S2 |
@@ -69,7 +69,7 @@ Every user story is shown on at least one mockup and one storyboard. Mockup ids 
 
 | Screen | Name | User stories |
 |---|---|---|
-| E00 | Sign In | 02.03.01, 03.11.01, 01.07.03, 01.09.01 |
+| E00 | Sign In | 01.09.01, 02.03.01, 03.11.01 |
 | E01 | Welcome (first launch) | 01.09.01, 01.07.03, 01.11.01 |
 | E02 | Explore | 01.01.01, 01.01.02, 01.01.03, 01.01.04, 01.01.05, 01.01.06, 01.12.01, 01.06.01, 01.03.01 |
 | E03 | Filter | 01.01.02, 01.01.03 |

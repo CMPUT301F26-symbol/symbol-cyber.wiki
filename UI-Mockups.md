@@ -10,13 +10,13 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 
 ![E00](images/ui/mockups/E00-sign-in.png)
 
-1. Email and password fields. Email must be a valid address; password is hidden as it is typed. (Added by the team; not in the current user stories.)
-2. Forgot password sends a reset link to the email.
-3. Sign in checks the email and password and opens the home screen for the account's role: Explore (E02) for entrants, My Campsites (O01) for owners, Admin (A01) for admins. (US 02.03.01, US 03.11.01)
-4. Create account opens Welcome (E01) to make a new profile. (US 01.07.03)
-5. Continue with this device signs in by device ID with no username or password, as the spec requires. (US 01.09.01)
+1. The app reads the device ID on launch and finds the saved profile, so the user is signed in without a username or password. (US 01.09.01)
+2. The user picks a role. Entrant opens Explore (E02); Campsite Owner opens My Campsites (O01). (US 01.09.01, US 02.03.01)
+3. Admin only appears for admin profiles and opens the admin view (A01). The same profile can also continue as Entrant or Owner. (US 03.11.01)
+4. If this device has no profile yet, the user goes to Welcome (E01) to create one. (US 01.09.01)
 
-**Covers:** US 02.03.01, US 03.11.01, US 01.07.03, US 01.09.01
+**Covers:** US 01.09.01, US 02.03.01, US 03.11.01
+
 
 ### E01: Welcome (first launch)
 
