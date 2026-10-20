@@ -1,6 +1,6 @@
 # CRC Cards - Object-Oriented Analysis
 
-[[Home|Return to Wiki Home]]
+[Home](https://github.com/CMPUT301F26-symbol/symbol-cyber/wiki)
 
 ## 1. Overview
 
