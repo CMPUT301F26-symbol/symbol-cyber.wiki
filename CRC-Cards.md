@@ -48,7 +48,12 @@ Each card includes:
 <img width="767" height="395" alt="Screenshot 2026-10-18 at 10 49 36 PM" src="https://github.com/user-attachments/assets/0c0e5e93-54d2-4618-83b3-ffb285c31242" />
 
 
-## 3. Team Responsibility
+## 3. User Class Relationship 
+
+In our code, the relationship between User and the other classes (Admin, Entrant, and campsiteOwner) follows a role based relationship. All 4 are separate classes, however User has a set of roles that holds Admin, Entrant, and campsiteOwner. Once a User is instantiated, it will get assigned a specific Role that will either be Admin, Entrant, or campsiteOwner. A special method is provided in the User class for when role is Admin and let's it have special permission to swap between roles
+
+
+## 4. Team Responsibility
 
 **Assigned Member:** Noor Alam
 
