@@ -27,7 +27,7 @@ Each card includes:
 
 <img width="767" height="395" alt="Screenshot 2026-10-18 at 10 45 50 PM" src="https://github.com/user-attachments/assets/a4cd6b7f-facf-400f-bad4-db6fe239f1b0" />
 
-<img width="767" height="395" alt="Screenshot 2026-10-18 at 10 46 13 PM" src="https://github.com/user-attachments/assets/b6617aa8-eca5-4d91-9ae0-0640cb236c2b" />
+<img width="857" height="448" alt="Screenshot 2026-10-27 at 3 58 19 PM" src="https://github.com/user-attachments/assets/018681fe-ef53-4873-b85a-2781cd1c390c" />
 
 <img width="767" height="395" alt="Screenshot 2026-10-18 at 10 46 49 PM" src="https://github.com/user-attachments/assets/2bd016ab-21ee-4ddd-b0de-49a8e3832794" />
 
