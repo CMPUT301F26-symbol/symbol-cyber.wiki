@@ -2,11 +2,16 @@
 
 Welcome to our team project wiki. This wiki contains the planning and design deliverables for our CMPUT 301 project Symbol
 
-**Submission deadline:** October 20, 2026, at 5:00 PM  
+**Part 3 checkpoint:** November 6, 2026, at 5:00 PM (America/Edmonton)
+
+**Sprint 1 lab review:** October 27, 2026
+
 **Repository:** [symbol-cyber](https://github.com/CMPUT301F26-symbol/symbol-cyber.git)
 **GitHub Project board:** [Symbol Project](https://github.com/orgs/CMPUT301F26-symbol/projects/2/views/1)
 
 ## 1. Wiki Navigation
+
+- [Sprint 1](Sprint-1) — current stories, owners, dependencies, demo checks, and [Part 2 feedback addressed](Sprint-1#part-2-feedback-addressed).
 
 - [[Product-Backlog|Product Backlog]] - GitHub Issues for user stories, acceptance criteria, estimates, risks, and halfway checkpoint planning.
 - | [[UI Mockups]] · [[Storyboards]] · [[US to Screen Traceability]] |  - Annotated screen designs, labelled transitions, and user flows.
@@ -101,19 +106,13 @@ All final Part 2 materials must be in the team GitHub repository and wiki by the
 - Keep user story IDs consistent across the backlog, UI designs, and CRC cards.
 - Check that all four deliverable pages and embedded images render correctly in the wiki.
 
-## 7. Meeting Notes and Follow-up Actions
+## 7. Sprint 1 and Part 2 feedback addressed
 
-**Meeting date:** Add date
+See [Sprint 1](Sprint-1) for the October 27 planning/status snapshot, story owners, dependencies, and the owner-to-entrant Firestore demo checklist.
 
-### Issues and gaps identified
+The [Part 2 feedback addressed](Sprint-1#part-2-feedback-addressed) section records the October 20 feedback, verified corrections, evidence, and remaining follow-ups. Current corrections do not establish that they were present before the Part 2 deadline.
 
-- Add instructor feedback here.
-
-### Follow-up assignments
-
-| Fix or action | Assigned member | Target date | Status |
-| --- | --- | --- | --- |
-| Add action | Add member | Add date | To do |
+Process owner: Dean Elbery (@EazyDean), [T8 #93](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/93). Each story owner updates the issue, Project board, and wiki backlog when work changes status.
 
 ---
 
