@@ -86,12 +86,12 @@ Part 3 (the Halfway checkpoint) requires roughly half the requirements working a
 
 | US # | Story | SP | Risk | ½ | Owner | Status |
 |------|-------|----|------|---| --- | --- |
-| [US 02.01.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/27) | As a campsite owner, I want to register my campsite with the app. | 3 | M | ✓ | Fahad (@Fahada-code) | ✓ |
-| [US 02.01.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/28) | As a campsite owner, I want to provide campsite details (name, location, amenities, max occupancy, map location, optional image, tags). | 5 | M | ✓ | Dean (@EazyDean) | Todo — T2/T3 dependency |
+| [US 02.01.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/27) | As a campsite owner, I want to register my campsite with the app. | 3 | M | ✓ | Fahad (@Fahada-code) | Done |
+| [US 02.01.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/28) | As a campsite owner, I want to provide campsite details (name, location, amenities, max occupancy, map location, optional image, tags). | 5 | M | ✓ | Fahad (@Fahada-code) | Done |
 | [US 02.01.03](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/29) | As a campsite owner, I want to update details about my campsite. | 2 | L | – | Unassigned | Todo |
 | [US 02.01.04](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/30) | As a campsite owner, I want to view details of my campsite. | 1 | L | ✓ | Unassigned | Todo |
 | [US 02.02.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/61) | As a campsite owner, I want the system to generate a unique QR code that links to the campsite details. | 5 | H | ✓ | Fahad (@Fahada-Code) | Todo |
-| [US 02.03.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/62) | As a campsite owner, I want to view a list of my campsites. | 2 | L | ✓ | Unassigned | Todo |
+| [US 02.03.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/62) | As a campsite owner, I want to view a list of my campsites. | 2 | L | ✓ | Fahad (@Fahada-code) | Done |
 | [US 02.04.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/63) | As a campsite owner, I want to list my campsite in a lottery for a certain period. | 3 | M | ✓ | Noor (@nooralam15) | Todo |
 | [US 02.04.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/64) | As a campsite owner, I want to list multiple campsites in a lottery for a certain period. | 5 | H | – | Unassigned | Todo |
 | [US 02.04.03](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/65) | As a campsite owner, I want to set a registration period. | 2 | L | ✓ | Noor (@nooralam15) | Todo |
@@ -115,12 +115,12 @@ Part 3 (the Halfway checkpoint) requires roughly half the requirements working a
 
 | US # | Story | SP | Risk | ½ | Owner | Status |
 |------|-------|----|------|---| --- | --- |
-| [US 03.01.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/81) | As an admin, I want to remove registered campsites. | 3 | M | ✓ | Unassigned | Todo |
+| [US 03.01.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/81) | As an admin, I want to remove registered campsites. | 3 | M | ✓ | Fahad (@Fahada-code) | Done |
 | [US 03.02.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/82) | As an admin, I want to remove profiles. | 3 | M | – | Unassigned | Todo |
 | [US 03.03.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/83) | As an admin, I want to remove images. | 2 | M | – | Unassigned | Todo |
-| [US 03.04.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/84) | As an admin, I want to browse campsites. | 2 | L | – | Unassigned | Todo |
-| [US 03.05.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/85) | As an admin, I want to browse profiles. | 2 | L | – | Unassigned | Todo |
-| [US 03.06.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/86) | As an admin, I want to browse uploaded images so I can remove them if necessary. | 3 | M | – | Unassigned | Todo |
+| [US 03.04.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/84) | As an admin, I want to browse campsites. | 2 | L | – | Fahad (@Fahada-code) | Done |
+| [US 03.05.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/85) | As an admin, I want to browse profiles. | 2 | L | ✓ | Fahad (@Fahada-code) | Done |
+| [US 03.06.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/86) | As an admin, I want to browse uploaded images so I can remove them if necessary. | 3 | M | Done | Unassigned | Todo |
 | [US 03.07.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/87) | As an admin, I want to remove campsite owners that violate app policy. | 5 | H | – | Unassigned | Todo |
 | [US 03.08.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/88) | As an admin, I want to review logs of all notifications. | 3 | M | – | Unassigned | Todo |
 | [US 03.11.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/89) | As an admin, I should be able to be a campsite owner and/or entrant with my admin profile. | 5 | H | – | Unassigned | Todo |
