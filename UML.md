@@ -9,9 +9,6 @@ Updated November 6, 2026 with the diagram supplied by Dean.
 [Open the full-size original SVG](https://raw.githubusercontent.com/wiki/CMPUT301F26-symbol/symbol-cyber/images/uml/updated.drawio.svg). The file is preserved unchanged, including its embedded draw.io data. Download it and open it in diagrams.net to edit the diagram.
 
 
-## Updated UML Containing All Classes 
-<img width="2402" height="7900" alt="image" src="https://github.com/user-attachments/assets/112787d3-45da-42b2-aca6-f2ca35bead6d" />
-
 ## Earlier implementation views
 
 The earlier code-linked diagrams are retained below as a separate implementation snapshot.
