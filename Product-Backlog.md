@@ -86,7 +86,7 @@ Part 3 (the Halfway checkpoint) requires roughly half the requirements working a
 
 | US # | Story | SP | Risk | ½ | Owner | Status |
 |------|-------|----|------|---| --- | --- |
-| [US 02.01.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/27) | As a campsite owner, I want to register my campsite with the app. | 3 | M | ✓ | Dean (@EazyDean) | Todo — T2/T3 dependency |
+| [US 02.01.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/27) | As a campsite owner, I want to register my campsite with the app. | 3 | M | ✓ | Fahad (@Fahada-code) | ✓ |
 | [US 02.01.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/28) | As a campsite owner, I want to provide campsite details (name, location, amenities, max occupancy, map location, optional image, tags). | 5 | M | ✓ | Dean (@EazyDean) | Todo — T2/T3 dependency |
 | [US 02.01.03](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/29) | As a campsite owner, I want to update details about my campsite. | 2 | L | – | Unassigned | Todo |
 | [US 02.01.04](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/30) | As a campsite owner, I want to view details of my campsite. | 1 | L | ✓ | Unassigned | Todo |
