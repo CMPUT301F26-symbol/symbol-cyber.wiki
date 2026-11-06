@@ -13,8 +13,15 @@ Welcome to our team project wiki. This wiki contains the planning and design del
 
 ## 1. Wiki Navigation
 
-- [November 2-8 sprint and November 3 review](Sprint-2026-11-02) - story owners, development evidence, meeting record, and follow-ups.
-- [Sprint 1](Sprint-1) - historical October 27 stories, dependencies, demo checks, and [Part 2 feedback addressed](Sprint-1#part-2-feedback-addressed).
+### Weekly sprint planning
+
+- [Sprint Planning and Reviews](Sprint-Planning-and-Reviews) - weekly plans, story owners and lab review records.
+- [November 2-8 sprint and November 3 review](Sprint-2026-11-02) - current dated weekly record.
+- [Sprint 1](Sprint-1) - historical October 27 story scope and demo checks.
+
+### Project-part feedback and deliverables
+
+- [Project Part 2 Feedback](Project-Part-2-Feedback) - recorded TA feedback, corrections, owners and outstanding follow-ups.
 
 - [[Product-Backlog|Product Backlog]] - GitHub Issues for user stories, acceptance criteria, estimates, risks, and halfway checkpoint planning.
 - | [[UI Mockups]] · [[Storyboards]] · [[US to Screen Traceability]] |  - Annotated screen designs, labelled transitions, and user flows.
@@ -109,13 +116,13 @@ All final Part 2 materials must be in the team GitHub repository and wiki by the
 - Keep user story IDs consistent across the backlog, UI designs, and CRC cards.
 - Check that all four deliverable pages and embedded images render correctly in the wiki.
 
-## 7. Sprint 1 and Part 2 feedback addressed
+## 7. Sprint Planning and Reviews
 
-See [Sprint 1](Sprint-1) for the October 27 planning/status snapshot, story owners, dependencies, and the owner-to-entrant Firestore demo checklist.
+Use [Sprint Planning and Reviews](Sprint-Planning-and-Reviews) for the weekly record index, [November 2-8](Sprint-2026-11-02) for this week's stories and November 3 progress check, and [Sprint 1](Sprint-1) for the historical October 27 snapshot. Each story owner supplies their progress and evidence; Dean coordinates the weekly records.
 
-The [Part 2 feedback addressed](Sprint-1#part-2-feedback-addressed) section records the October 20 feedback, verified corrections, evidence, and remaining follow-ups. Current corrections do not establish that they were present before the Part 2 deadline.
+## 8. Project Part 2 Feedback
 
-Process owner: Dean Elbery (@EazyDean), [T8 #93](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/93). Each story owner updates the issue, Project board, and wiki backlog when work changes status.
+[Project Part 2 Feedback](Project-Part-2-Feedback) records the October 20 feedback and the corrections/evidence recorded October 27, with named owners and outstanding follow-ups. It is separate from weekly sprint planning. Moving the record does not imply a new TA review or that later corrections existed before the Part 2 deadline.
 
 ---
 

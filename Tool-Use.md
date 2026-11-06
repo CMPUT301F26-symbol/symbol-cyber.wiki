@@ -58,7 +58,7 @@ To make work attributable and avoid conflicting changes, our team follows these 
 3. **Keep the Wiki current.** Document finished work in the appropriate deliverable page, and maintain working navigation links from the Wiki home page.
 4. **Avoid rewriting shared history.** Do not rebase or force-push shared branches. Configure Git with `git config pull.rebase false`.
 5. **Review cross-deliverable consistency.** Match user story numbers across issues, screens, storyboards, and CRC cards. Check CRC collaborators for consistency.
-6. **Record team feedback.** Document instructor feedback, unresolved gaps, the person responsible, and a target completion date in the Wiki.
+6. **Record team feedback.** Keep [Project Part 2 Feedback](Project-Part-2-Feedback) separate from [Sprint Planning and Reviews](Sprint-Planning-and-Reviews). Document instructor feedback, unresolved gaps, the person responsible, and a target completion date in the appropriate record.
 
 **Evidence of individual activity:** [Repository commits](https://github.com/CMPUT301F26-symbol/symbol-cyber/commits/main), [contributors](https://github.com/CMPUT301F26-symbol/symbol-cyber/graphs/contributors), issue assignees, Project board statuses, and each Wiki page's **History** view. Wiki edits and repository commits are separate histories; check both.
 
