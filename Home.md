@@ -26,7 +26,7 @@ Welcome to our team project wiki. This wiki contains the planning and design del
 - [[Product-Backlog|Product Backlog]] - GitHub Issues for user stories, acceptance criteria, estimates, risks, and halfway checkpoint planning.
 - | [[UI Mockups]] · [[Storyboards]] · [[US to Screen Traceability]] |  - Annotated screen designs, labelled transitions, and user flows.
 - [[CRC-Cards|CRC Cards]] - Domain classes, responsibilities, collaborators, and user story coverage.
-- [UML Class Diagrams](UML) - implemented models, controllers, repositories and their relationships.
+- [UML Class Diagrams](UML) - the current team-provided diagram, with earlier implementation views retained below.
 - [[Tool-Use|Tool Use]] - Repository organization, GitHub workflow, and contribution tracking.
 
 ## 2. Team Members and Responsibilities
