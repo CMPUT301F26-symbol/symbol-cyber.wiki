@@ -4,9 +4,13 @@ CMPUT 301 (F26) · Team **symbol-cyber**
 
 The authoritative backlog lives in **[GitHub Issues](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues)** — one issue per user story. This page mirrors them; each **US #** links to its issue.
 
-## Sprint 1 progress
+## Current weekly record
 
-Current sprint plan and ownership: [Sprint 1](Sprint-1). Status snapshot: October 27, 2026. **Todo** includes work awaiting a dependency; **In Progress** means active work; **Done** requires merged implementation and verified acceptance criteria. Every story is still open at this snapshot. T1/T4 are completed foundation tasks, not completed user stories. T7 covers research only for #9, #25, #61, and #77.
+See [November 2-8 sprint and November 3 lab review](Sprint-2026-11-02) for the updated team work split, November 6 GitHub evidence and confirmed meeting attendance. The older owner/status rows below are the October 27 snapshot; do not treat them as current completion or TA acceptance.
+
+## Historical Sprint 1 progress
+
+Historical sprint plan and ownership: [Sprint 1](Sprint-1). Status snapshot: October 27, 2026. **Todo** includes work awaiting a dependency; **In Progress** means active work; **Done** requires merged implementation and verified acceptance criteria. Every story is still open at this snapshot. T1/T4 are completed foundation tasks, not completed user stories. T7 covers research only for #9, #25, #61, and #77.
 
 When a story is complete, close its GitHub issue, move its Project card to Done, and update its row here with a link to the merged PR and verification evidence. Future-sprint stories may remain unassigned.
 

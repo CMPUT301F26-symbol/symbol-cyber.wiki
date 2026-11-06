@@ -4,14 +4,17 @@ Welcome to our team project wiki. This wiki contains the planning and design del
 
 **Part 3 checkpoint:** November 6, 2026, at 5:00 PM (America/Edmonton)
 
-**Sprint 1 lab review:** October 27, 2026
+**Current weekly record:** [November 2-8](Sprint-2026-11-02) - November 3 lab progress check, all six members and Hanzheng Dai present. Record prepared November 6; formal story acceptance was not reported.
+
+**Historical Sprint 1 lab review:** October 27, 2026
 
 **Repository:** [symbol-cyber](https://github.com/CMPUT301F26-symbol/symbol-cyber.git)
 **GitHub Project board:** [Symbol Project](https://github.com/orgs/CMPUT301F26-symbol/projects/2/views/1)
 
 ## 1. Wiki Navigation
 
-- [Sprint 1](Sprint-1) — current stories, owners, dependencies, demo checks, and [Part 2 feedback addressed](Sprint-1#part-2-feedback-addressed).
+- [November 2-8 sprint and November 3 review](Sprint-2026-11-02) - story owners, development evidence, meeting record, and follow-ups.
+- [Sprint 1](Sprint-1) - historical October 27 stories, dependencies, demo checks, and [Part 2 feedback addressed](Sprint-1#part-2-feedback-addressed).
 
 - [[Product-Backlog|Product Backlog]] - GitHub Issues for user stories, acceptance criteria, estimates, risks, and halfway checkpoint planning.
 - | [[UI Mockups]] · [[Storyboards]] · [[US to Screen Traceability]] |  - Annotated screen designs, labelled transitions, and user flows.
