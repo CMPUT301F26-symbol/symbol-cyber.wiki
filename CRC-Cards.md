@@ -1,5 +1,7 @@
 # CRC Cards - Object-Oriented Analysis
 
+The implemented class diagrams are maintained separately in [UML Class Diagrams](UML).
+
 [Home](https://github.com/CMPUT301F26-symbol/symbol-cyber/wiki)
 
 ## 1. Overview
