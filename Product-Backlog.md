@@ -60,9 +60,9 @@ Part 3 (the Halfway checkpoint) requires roughly half the requirements working a
 | [US 01.01.03](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/3) | As an entrant, I want to see a list of campsites based on my filters. | 2 | L | ✓ |  | Todo |
 | [US 01.01.04](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/4) | As an entrant, I want to see campsite summary information (name, location, max occupancy, rating). | 2 | L | ✓ | Dean (@EazyDean) | Todo |
 | [US 01.01.05](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/5) | As an entrant, I want to see details of a campsite. | 2 | L | ✓ | Aalok (@Mishra411) | Todo |
-| [US 01.01.06](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/6) | As an entrant, I want to join an active lottery from the campsite details screen. | 2 | M | ✓ | Abhishek (@AByte-voyager) | Todo |
-| [US 01.02.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/7) | As an entrant, I want to join the waiting list for a campsite lottery. | 3 | M | ✓ | Unassigned | Todo |
-| [US 01.02.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/8) | As an entrant, I want to leave the waiting list for a campsite lottery. | 2 | L | ✓ | Unassigned | Todo |
+| [US 01.01.06](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/6) | As an entrant, I want to join an active lottery from the campsite details screen. | 2 | M | ✓ | Abhishek (@AByte-voyager) | Done |
+| [US 01.02.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/7) | As an entrant, I want to join the waiting list for a campsite lottery. | 3 | M | ✓ | Abhishek (@AByte-voyager)| Done |
+| [US 01.02.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/8) | As an entrant, I want to leave the waiting list for a campsite lottery. | 2 | L | ✓ | Abhishek (@AByte-voyager) | Done |
 | [US 01.03.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/9) | As an entrant, I want to receive a notification when I win the campsite lottery. | 3 | H | ✓ | Fahad (@Fahada-Code) | Todo |
 | [US 01.03.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/10) | As an entrant, I want to receive a notification when I lose the campsite lottery. | 2 | M | – | Unassigned | Todo |
 | [US 01.04.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/11) | As an entrant, if I win the lottery, I want to see available dates I can reserve. | 3 | M | – | Unassigned | Todo |
@@ -70,7 +70,7 @@ Part 3 (the Halfway checkpoint) requires roughly half the requirements working a
 | [US 01.04.03](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/13) | As an entrant, if I win the lottery, I want to decline a reservation. | 2 | M | – | Unassigned | Todo |
 | [US 01.05.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/14) | As an entrant, I want to receive confirmation of my campsite reservation. | 2 | L | – | Unassigned | Todo |
 | [US 01.05.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/15) | As an entrant, I want to receive reservation by notification or downloadable CSV. | 3 | M | – | Unassigned | Todo |
-| [US 01.06.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/16) | As an entrant, I want to view a list of my active reservations. | 2 | L | ✓ | Unassigned | Todo |
+| [US 01.06.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/16) | As an entrant, I want to view a list of my active reservations. | 2 | L | ✓ |Aalok (@Mishra411)| Done |
 | [US 01.06.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/17) | As an entrant, I want to view a list of my past reservations. | 2 | L | – | Unassigned | Todo |
 | [US 01.07.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/18) | As an entrant, I want to cancel my campsite reservation. | 2 | M | – | Unassigned | Todo |
 | [US 01.07.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/19) | As an entrant, I want confirmation of my cancellation by notification or downloadable CSV. | 2 | M | – | Unassigned | Todo |
@@ -99,14 +99,14 @@ Part 3 (the Halfway checkpoint) requires roughly half the requirements working a
 | [US 02.04.05](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/67) | As a campsite owner, I want to set the number of lottery winners. | 2 | M | ✓ | Noor (@nooralam15) | Todo |
 | [US 02.04.06](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/68) | As a campsite owner, I want to update my campsite lottery listing. | 3 | M | – | Unassigned | Todo |
 | [US 02.04.07](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/69) | As a campsite owner, I want to optionally set a capacity for my lottery waitlist. | 3 | M | ✓ | Noor (@nooralam15) | Todo |
-| [US 02.05.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/70) | As a campsite owner, I want the system to automatically draw winners after the registration period ends. | 5 | H | ✓ | Unassigned | Todo |
-| [US 02.06.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/71) | As a campsite owner, I want to view the currently booked dates for my campsite. | 2 | L | ✓ | Unassigned | Todo |
-| [US 02.07.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/72) | As a campsite owner, I want to view a list of active reservations. | 2 | L | ✓ | Unassigned | Todo |
+| [US 02.05.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/70) | As a campsite owner, I want the system to automatically draw winners after the registration period ends. | 5 | H | ✓ | Aalok (@Mishra411) | Done |
+| [US 02.06.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/71) | As a campsite owner, I want to view the currently booked dates for my campsite. | 2 | L | ✓ | Aalok (@Mishra411) | Done |
+| [US 02.07.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/72) | As a campsite owner, I want to view a list of active reservations. | 2 | L | ✓ | Aalok (@Mishra411)| Done |
 | [US 02.07.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/73) | As a campsite owner, I want to view a list of past reservations. | 2 | L | – | Unassigned | Todo |
 | [US 02.07.03](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/74) | As a campsite owner, I want to view a list of cancelled reservations. | 2 | L | – | Unassigned | Todo |
-| [US 02.08.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/75) | As a campsite owner, I want to reject a reservation. | 3 | M | ✓ | Unassigned | Todo |
-| [US 02.09.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/76) | As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery. | 2 | L | ✓ | Unassigned | Todo |
-| [US 02.10.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/77) | As a campsite owner, I want to send notifications to entrants who have joined the waitlist for my campsite lottery. | 5 | H | ✓ | Fahad (@Fahada-Code) | Todo |
+| [US 02.08.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/75) | As a campsite owner, I want to reject a reservation. | 3 | M | ✓ |Aalok (@Mishra411) | Done |
+| [US 02.09.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/76) | As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery. | 2 | L | ✓ | Abhishek (@AByte-voyager)| Done|
+| [US 02.10.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/77) | As a campsite owner, I want to send notifications to entrants who have joined the waitlist for my campsite lottery. | 5 | H | ✓ | Abhishek (@AByte-voyager) | Done |
 | [US 02.10.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/78) | As a campsite owner, I want to view a list of all notifications I have sent. | 2 | L | – | Unassigned | Todo |
 | [US 02.11.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/79) | As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation. | 2 | L | – | Unassigned | Todo |
 | [US 02.12.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/80) | As a campsite owner, I want to message a user who is reserving my campsite. | 5 | H | – | Unassigned | Todo |
