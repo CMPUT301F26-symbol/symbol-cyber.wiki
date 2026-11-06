@@ -25,7 +25,7 @@ Welcome to our team project wiki. This wiki contains the planning and design del
 
 | Team Member | Assigned Responsibility | Work Owned |
 | --- | --- | --- |
-| Fahad Khan | Product Backlog | Issues, Project board, backlog wiki summary |
+| Fahad Khan | Product Backlog | Issues, Project board, backlog wiki summary. Also worked on the Firebase and added collections to it. Worked on issues US 02.01.01, US 02.01.02, US 02.03.01, US 03.01.01, US 03.04.01, US 03.05.01 |
 | Amr Soliman | Product Backlog | Issues, Project board, backlog wiki summary |
 | Aalok Mishra | UI Mockups and Storyboards | Screen mockups, flows, labelled transitions, PNGs in wiki |
 | Abhishek Mishra | UI Mockups and Storyboards | Screen mockups, flows, labelled transitions, PNGs in wiki |
