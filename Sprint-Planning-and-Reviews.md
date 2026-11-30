@@ -11,6 +11,7 @@ Project milestone feedback is maintained separately in [Project Part 2 Feedback]
 | Sprint 1 | [October 27 record](https://github.com/CMPUT301F26-symbol/symbol-cyber/wiki/Sprint-1) | Historical October 27 snapshot; meeting acceptance is recorded only where evidence exists |
 | November 2-8, 2026 | [Weekly plan and review](https://github.com/CMPUT301F26-symbol/symbol-cyber/wiki/Sprint-2026-11-02) | November 3 progress check with all six members and Hanzheng Dai present, confirmed by Dean |
 | November 17, 2026 | [Sprint meeting and assignments](Sprint-2026-11-17) | The six team members discussed Part 3 feedback and divided the remaining stories, with a minimum of three per person. |
+| November 24, 2026 | [TA demo and sprint plan](Sprint-2026-11-24) | The team demonstrated the app to the TA and discussed reservation and QR code issues. |
 
 The November 2-8 record was prepared November 6 from the team work split, GitHub evidence and Dean's meeting confirmation. It does not claim a plan was saved at the week's start or that the TA formally accepted every listed story. No additional weekly meetings are inferred from missing records.
 

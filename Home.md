@@ -4,7 +4,7 @@ Welcome to our team project wiki. This wiki contains the planning and design del
 
 **Part 3 checkpoint:** November 6, 2026, at 5:00 PM (America/Edmonton)
 
-**Latest sprint record:** [November 17](Sprint-2026-11-17) - the team discussed Part 3 feedback and divided the remaining user stories.
+**Latest sprint record:** [November 24](Sprint-2026-11-24) - TA demo, outstanding issues, and plans to finish stories, UML, and documentation.
 
 **Historical Sprint 1 lab review:** October 27, 2026
 
@@ -16,6 +16,7 @@ Welcome to our team project wiki. This wiki contains the planning and design del
 ### Weekly sprint planning
 
 - [Sprint Planning and Reviews](Sprint-Planning-and-Reviews) - weekly plans, story owners and lab review records.
+- [November 24 sprint](Sprint-2026-11-24) - TA demo, reservation and QR code issues, and planned deadlines.
 - [November 17 sprint](Sprint-2026-11-17) - team meeting, story assignments, and the three-story minimum.
 - [November 2-8 sprint and November 3 review](Sprint-2026-11-02) - weekly plan and lab progress check.
 - [Sprint 1](Sprint-1) - historical October 27 story scope and demo checks.
@@ -121,7 +122,7 @@ All final Part 2 materials must be in the team GitHub repository and wiki by the
 
 ## 7. Sprint Planning and Reviews
 
-The [Sprint Planning and Reviews](Sprint-Planning-and-Reviews) index links the [November 17 planning meeting](Sprint-2026-11-17), the [November 2-8 plan and November 3 progress check](Sprint-2026-11-02), and the [October 27 snapshot](Sprint-1). Dean coordinates the records, and each story owner supplies progress and evidence.
+The [Sprint Planning and Reviews](Sprint-Planning-and-Reviews) index links the [November 24 TA demo](Sprint-2026-11-24), the [November 17 planning meeting](Sprint-2026-11-17), the [November 2-8 plan and November 3 progress check](Sprint-2026-11-02), and the [October 27 snapshot](Sprint-1). Dean coordinates the records, and each story owner supplies progress and evidence.
 
 ## 8. Project Part 2 Feedback
 
