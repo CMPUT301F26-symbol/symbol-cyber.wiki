@@ -34,11 +34,11 @@ Welcome to our team project wiki. This wiki contains the planning and design del
 | Team Member | Assigned Responsibility | Work Owned |
 | --- | --- | --- |
 | Fahad Khan | Product Backlog | Issues, Project board, backlog wiki summary. Set up Firebase and documented the Firestore data model. Built the campsite owner features for registering, describing, editing and listing campsites, plus shared lotteries between owners. Built admin tools for browsing campsites, profiles and images, and for removing campsites, ratings and reviews. |
-| Amr Soliman | Product Backlog | Issues, Project board, backlog wiki summary |
-| Aalok Mishra | UI Mockups and Storyboards | Screen mockups, flows, labelled transitions, PNGs in wiki |
-| Abhishek Mishra | UI Mockups and Storyboards | Screen mockups, flows, labelled transitions, PNGs in wiki |
-| Noor Alam | CRC Cards | Domain-class CRC cards and consistency checks |
-| Dean Elbery | Wiki Structure and Tool Use | Wiki home and navigation, README, `.gitignore`, contribution and issue checks |
+| Amr Soliman | Product Backlog | Issues, Project board, backlog wiki summary. Built device-based identity so users don't need a password, the editable user profile and switching between entrant, owner and admin modes. Connected the first campsite registration and browsing screens to Firestore. Built lottery winner and non-winner notifications and the notification opt-out. |
+| Aalok Mishra | UI Mockups and Storyboards | Screen mockups, flows, labelled transitions, PNGs in wiki. Kept the mockups, storyboards and user story to screen traceability up to date as new stories were added. Built the navigation shell and accessibility mode. Built the automatic lottery draw, reservation lists for entrants and owners (active, past and cancelled), booked dates, rejecting reservations, the campsite rules check before reserving, and messaging between owners and entrants. |
+| Abhishek Mishra | UI Mockups and Storyboards | Screen mockups, flows, labelled transitions, PNGs in wiki. Set up the Android project skeleton. Built joining and leaving lottery waiting lists, the owner's waiting list view and notifications to waitlisted entrants, and the owner's sent notification history. Built the winner's reservation flow (choosing dates and campsites, or declining) and cancelling a reservation. |
+| Noor Alam | CRC Cards | Domain-class CRC cards and consistency checks. Created the first model classes and updated the UML. Built lottery creation for owners (registration and booking periods, number of winners, waitlist capacity), lotteries with multiple campsites and editing a lottery. Built entrant campsite ratings. |
+| Dean Elbery | Wiki Structure and Tool Use | Wiki home and navigation, README, `.gitignore`, contribution and issue checks. Recorded sprint planning, reviews and Part 2 feedback, and set up the UML page. Built campsite search, filters, summary cards and details, owner campsite details, and QR code generation and scanning. Built entrant reviews and admin tools for removing profiles, images and campsite owners, plus notification and message logs. |
 
 All team members are expected to review one another's work and make their own contributions visible in GitHub.
 
