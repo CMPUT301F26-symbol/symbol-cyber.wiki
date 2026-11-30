@@ -18,14 +18,13 @@ Each card includes:
 
 ## 2. CRC Cards
 
-<img width="838" height="428" alt="Screenshot 2026-10-20 at 3 19 59 PM" src="https://github.com/user-attachments/assets/6a847e0b-8d76-4f9e-bbbb-15b531107184" />
+<img width="817" height="418" alt="Screenshot 2026-11-30 at 12 09 16 PM" src="https://github.com/user-attachments/assets/10941918-2b57-43df-af1f-8d73cb93b369" />
 
-<img width="838" height="428" alt="Screenshot 2026-10-20 at 3 29 11 PM" src="https://github.com/user-attachments/assets/aeae6d9c-7671-46c6-a2ef-42e1a352799a" />
+<img width="817" height="418" alt="Screenshot 2026-11-30 at 12 09 43 PM" src="https://github.com/user-attachments/assets/8a521a27-d61a-4352-9e0c-e1067138e17a" />
 
-<img width="838" height="428" alt="Screenshot 2026-10-20 at 3 22 31 PM" src="https://github.com/user-attachments/assets/00b93e43-61c3-4fa6-9c74-dff565ee4154" />
+<img width="817" height="418" alt="Screenshot 2026-11-30 at 12 10 05 PM" src="https://github.com/user-attachments/assets/44337a65-a8ad-4075-bab9-6d5308bb3aaa" />
 
-<img width="838" height="428" alt="Screenshot 2026-10-20 at 3 23 14 PM" src="https://github.com/user-attachments/assets/20fe6036-da77-42ee-b960-13c5ca7bfc96" />
-
+<img width="817" height="418" alt="Screenshot 2026-11-30 at 12 10 35 PM" src="https://github.com/user-attachments/assets/38736426-8522-41ab-b182-03391f907f7f" />
 
 <img width="767" height="395" alt="Screenshot 2026-10-18 at 10 45 50 PM" src="https://github.com/user-attachments/assets/a4cd6b7f-facf-400f-bad4-db6fe239f1b0" />
 
@@ -39,7 +38,7 @@ Each card includes:
 
 <img width="838" height="428" alt="Screenshot 2026-10-20 at 3 24 29 PM" src="https://github.com/user-attachments/assets/d7392913-7d18-4d8d-9910-27be9c12e34f" />
 
-<img width="767" height="395" alt="Screenshot 2026-10-18 at 10 48 24 PM" src="https://github.com/user-attachments/assets/f3884368-b60b-496b-8b97-e7bccd6b3793" />
+<img width="817" height="418" alt="Screenshot 2026-11-30 at 12 12 02 PM" src="https://github.com/user-attachments/assets/ef472dbe-3da9-4deb-a361-f6c5deb98b00" />
 
 <img width="767" height="395" alt="Screenshot 2026-10-18 at 10 48 40 PM" src="https://github.com/user-attachments/assets/d0a3e76b-6efa-46a0-bdf5-a9159cb6b3da" />
 
