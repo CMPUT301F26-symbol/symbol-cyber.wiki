@@ -1,8 +1,12 @@
 # UML Class Diagrams
 
-Updated November 6, 2026 with the diagram supplied by Dean.
+## Project Part 4 UML diagram
 
-## Current UML diagram
+[![Project Part 4 UML class diagram for Symbol](https://raw.githubusercontent.com/wiki/CMPUT301F26-symbol/symbol-cyber/images/uml/uml-part-4-preview.png)](https://raw.githubusercontent.com/wiki/CMPUT301F26-symbol/symbol-cyber/images/uml/uml-part-4-preview.png)
+
+Select the preview to zoom in, or [open the original editable draw.io SVG](https://raw.githubusercontent.com/wiki/CMPUT301F26-symbol/symbol-cyber/images/uml/umlpart4.txt.drawio.svg). The SVG includes the embedded drawing data for diagrams.net.
+
+## November 6, 2026 UML diagram
 
 [![Updated UML class diagram](https://raw.githubusercontent.com/wiki/CMPUT301F26-symbol/symbol-cyber/images/uml/updated.drawio.svg)](https://raw.githubusercontent.com/wiki/CMPUT301F26-symbol/symbol-cyber/images/uml/updated.drawio.svg)
 
