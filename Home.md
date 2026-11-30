@@ -94,8 +94,8 @@ Update these entries as the team finishes its work; they are placeholders, not v
 
 | Deliverable | Owner(s) | Status |
 | --- | --- | --- |
-| Product Backlog | Fahad, Amr | **Completed - Final Review**: All 60 product backlog issues have been created and reviewed to ensure they include the required information. The Product Backlog wiki page has been updated to mirror all 60 stories and the summary totals have been verified. |
-| UI Mockups and Storyboards | Aalok, Abhishek | **Completed:** 28 annotated mockups (E00–E13, O01–O09, A01–A05), 4 storyboards (S1–S4) with labelled transitions, and a user story to screen traceability table covering all 60 stories. Updated per TA feedback (E00 device sign-in only, price and refund removed, names matched to CRC classes). |
+| Product Backlog | Fahad, Amr | **Completed - Final Review**: All 66 product backlog issues have been created and reviewed to ensure they include the required information. The Product Backlog wiki page has been updated to mirror all 66 stories, with each completed story linked to its merged PR, and the summary totals have been verified. |
+| UI Mockups and Storyboards | Aalok, Abhishek | **Completed:** 28 annotated mockups (E00–E13, O01–O09, A01–A05), 4 storyboards (S1–S4) with labelled transitions, and a user story to screen traceability table covering all 66 stories. Updated per TA feedback (E00 device sign-in only, price and refund removed, names matched to CRC classes). |
 | CRC Cards | Noor | Completely finished the CRC cards and fixed up the loose ends |
 | Wiki Structure and Tool Use | Dean | **Completed - Final Review:** The GitHub Wiki structure and Tool Use documentation have been completed. The wiki home page has been organized with links to all four project deliverables, and the README has been updated to include team responsibilities, collaboration guidelines, important deadlines, and AI tool usage disclosures. All six team members have been assigned at least one GitHub Issue. |
 
