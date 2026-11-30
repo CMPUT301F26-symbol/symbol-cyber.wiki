@@ -1,6 +1,6 @@
 # UI Mockups
 
-Low-fidelity mockups of every main screen and dialog. Red numbers on each screen match its notes. Each mockup lists the user stories it covers.
+Low-fidelity mockups of every main screen and dialog. Red numbers on each screen match its notes. Each mockup lists the user stories it covers. Screens added in Part 4 (E05b, E09b, E12b, E14, O10, A01b, A06, A07) are drawn from the current app: same layout and labels.
 
 E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](Storyboards). Full mapping: [US-to-Screen-Traceability](US-to-Screen-Traceability).
 
@@ -76,6 +76,19 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 
 **Covers:** US 01.01.05, US 01.01.06, US 01.02.01, US 01.02.02, US 02.11.01
 
+### E05b: Campsite Details: Reviews
+
+![E05b](images/ui/mockups/E05b-campsite-reviews.png)
+
+Bottom of Campsite Details (E05), scrolled down.
+
+1. Reviews section for this campsite. (US 01.13.02)
+2. Each review shows who wrote it and what they wrote. (US 01.13.02)
+3. Write a review box, up to 1000 characters. Only shown after the entrant has a completed stay at this campsite. (US 01.13.02)
+4. Post review saves the review and adds it to the list. (US 01.13.02)
+
+**Covers:** US 01.13.02
+
 
 ### E06: Notifications
 
@@ -124,6 +137,16 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 
 **Covers:** US 01.06.01, US 01.06.02, US 01.07.01, US 01.05.02, US 01.13.01, US 02.08.01
 
+### E09b: My Reservations: Message Owner
+
+![E09b](images/ui/mockups/E09b-message-owner.png)
+
+1. Message owner on each active reservation opens the conversation with that campsite's owner (E14). (US 01.14.01)
+2. Cancel reservation, with a confirm dialog. (US 01.07.01)
+3. Past reservations, with completed stays. (US 01.06.02)
+
+**Covers:** US 01.14.01, US 01.07.01, US 01.06.02
+
 
 ### E10: Cancel Reservation
 
@@ -160,6 +183,15 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 
 **Covers:** US 01.07.03, US 01.09.01, US 01.10.01, US 03.11.01, US 01.11.01, US 01.08.01
 
+### E12b: Profile: Profile Photo
+
+![E12b](images/ui/mockups/E12b-profile-photo.png)
+
+1. Profile photo section at the top of Profile. Shows the photo, or "No photo uploaded". (US 01.08.02)
+2. Upload photo opens the phone's photo picker. Once a photo is set the buttons are Change photo and Remove photo. The change saves right away. (US 01.08.02)
+
+**Covers:** US 01.08.02
+
 ### E13: App Policy
 
 ![E13](images/ui/mockups/E13-policy.png)
@@ -168,6 +200,18 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 2. Back returns to the previous screen.
 
 **Covers:** US 01.11.01
+
+### E14: Message Owner
+
+![E14](images/ui/mockups/E14-message-owner.png)
+
+1. Conversation for one reservation, opened from Message owner (E09b). (US 01.14.01)
+2. Messages from the owner, with time. (US 01.14.01, US 02.12.01)
+3. The entrant's own messages, on the right. (US 01.14.01)
+4. Message box. (US 01.14.01)
+5. Send delivers the message to the owner of this campsite only. Only possible while the reservation is active. (US 01.14.01)
+
+**Covers:** US 01.14.01, US 02.12.01
 
 
 ## Campsite Owner
@@ -275,6 +319,19 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 
 **Covers:** US 02.12.01, US 03.12.01
 
+### O10: Shared Lotteries
+
+![O10](images/ui/mockups/O10-shared-lotteries.png)
+
+Opened from the Lotteries tab with Shared lotteries.
+
+1. Owners can add their own campsites to a lottery for the same stay; they can only change their own campsites. (US 02.04.08)
+2. Each lottery lists every campsite in it, marked as yours or another owner's. (US 02.04.08)
+3. Remove takes this owner's campsite out of the lottery. (US 02.04.08)
+4. Add puts one of this owner's other campsites into the lottery. Campsites can't change once entrants join or registration closes. (US 02.04.08)
+
+**Covers:** US 02.04.08
+
 ## Admin
 
 ### A01: Admin: Campsites
@@ -288,6 +345,17 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 5. Tabs for the other admin views: Profiles (A02), Images (A03), Logs (A04). (US 03.05.01, US 03.06.01, US 03.08.01)
 
 **Covers:** US 03.11.01, US 03.04.01, US 03.01.01, US 03.05.01, US 03.06.01, US 03.08.01
+
+### A01b: Admin: Campsites: Ratings and Reviews
+
+![A01b](images/ui/mockups/A01b-admin-ratings-reviews.png)
+
+1. All campsites in the app. (US 03.04.01)
+2. Ratings opens that campsite's ratings (A06). (US 03.09.01)
+3. Reviews opens that campsite's reviews (A07). (US 03.10.01)
+4. Remove deletes the campsite after a confirmation (A05). (US 03.01.01)
+
+**Covers:** US 03.04.01, US 03.09.01, US 03.10.01, US 03.01.01
 
 ### A02: Admin: Profiles
 
@@ -328,3 +396,25 @@ E = entrant, O = campsite owner, A = admin. How screens connect: [Storyboards](S
 3. Remove deletes the campsite and returns to the list. (US 03.01.01)
 
 **Covers:** US 03.01.01
+
+### A06: Admin: Campsite Ratings
+
+![A06](images/ui/mockups/A06-admin-ratings.png) ![A06 remove](images/ui/mockups/A06-admin-ratings-remove.png)
+
+1. Ratings for the chosen campsite. (US 03.09.01)
+2. The campsite's overall rating. (US 03.09.01)
+3. Each rating with its score, who gave it and a Remove button. (US 03.09.01)
+4. Remove asks for confirmation. The rating is deleted and the overall rating is worked out again without it. (US 03.09.01)
+
+**Covers:** US 03.09.01
+
+### A07: Admin: Campsite Reviews
+
+![A07](images/ui/mockups/A07-admin-reviews.png) ![A07 remove](images/ui/mockups/A07-admin-reviews-remove.png)
+
+1. Reviews for the chosen campsite. (US 03.10.01)
+2. A review that breaks the app policy, for example spam. (US 03.10.01)
+3. Each review shows who wrote it, with a Remove button. (US 03.10.01)
+4. Remove asks for confirmation. The review is deleted and no longer shown on Campsite Details. (US 03.10.01)
+
+**Covers:** US 03.10.01
