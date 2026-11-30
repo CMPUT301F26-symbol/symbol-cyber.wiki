@@ -76,11 +76,14 @@ Part 3 (the Halfway checkpoint) requires roughly half the requirements working a
 | [US 01.07.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/19) | As an entrant, I want confirmation of my cancellation by notification or downloadable CSV. | 2 | M | – | Amr (@awsolim) | Todo |
 | [US 01.07.03](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/20) | As an entrant, I want to update my personal information (name, email, phone) on my profile. | 2 | L | ✓ | Amr (@awsolim) | Done |
 | [US 01.08.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/21) | As an entrant, I want to delete my profile. | 2 | L | – | Amr (@awsolim) | Todo |
+| [US 01.08.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/141) | As an entrant, I want to add, update, or remove my profile image. | 3 | M | – | Amr (@awsolim) | Todo |
 | [US 01.09.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/22) | As an entrant, I want to be identified by my device, so I don't need a username/password. | 3 | H | ✓ | Amr (@awsolim) | Done |
 | [US 01.10.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/23) | As an entrant, I want to opt out of receiving notifications. | 2 | L | – | Noor (@nooralam15) | Done |
 | [US 01.11.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/24) | As an entrant, I want to see the app policy and guidelines. | 1 | L | – | Amr (@awsolim) | Todo |
 | [US 01.12.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/25) | As an entrant, I want to view campsite details by scanning the promotional QR code. | 5 | H | ✓ | Unassigned | Done |
 | [US 01.13.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/26) | As an entrant, I want to give a rating for a campsite. | 2 | M | – | Noor (@nooralam15) | Done |
+| [US 01.13.02](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/142) | As an entrant, I want to post a review for a campsite. | 2 | M | – | Dean (@EazyDean) | Done |
+| [US 01.14.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/143) | As an entrant, I want to message the campsite owner for a reservation that I have. | 5 | H | – | Aalok (@Mishra411) | Done |
 
 ## Campsite Owner (US 02)
 
@@ -99,6 +102,7 @@ Part 3 (the Halfway checkpoint) requires roughly half the requirements working a
 | [US 02.04.05](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/67) | As a campsite owner, I want to set the number of lottery winners. | 2 | M | ✓ | Noor (@nooralam15) | Done |
 | [US 02.04.06](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/68) | As a campsite owner, I want to update my campsite lottery listing. | 3 | M | – | Noor (@nooralam15) | Done |
 | [US 02.04.07](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/69) | As a campsite owner, I want to optionally set a capacity for my lottery waitlist. | 3 | M | ✓ | Noor (@nooralam15) | Done |
+| [US 02.04.08](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/144) | As a campsite owner, I want to list multiple campsites with other campsite owners in a lottery for a certain period. | 5 | H | – | Fahad (@Fahada-code) | Done |
 | [US 02.05.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/70) | As a campsite owner, I want the system to automatically draw winners after the registration period ends. | 5 | H | ✓ | Aalok (@Mishra411) | Done |
 | [US 02.06.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/71) | As a campsite owner, I want to view the currently booked dates for my campsite. | 2 | L | ✓ | Aalok (@Mishra411) | Done |
 | [US 02.07.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/72) | As a campsite owner, I want to view a list of active reservations. | 2 | L | ✓ | Aalok (@Mishra411) | Done |
@@ -123,14 +127,16 @@ Part 3 (the Halfway checkpoint) requires roughly half the requirements working a
 | [US 03.06.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/86) | As an admin, I want to browse uploaded images so I can remove them if necessary. | 3 | M | - | Fahad (@Fahada-code) | Done |
 | [US 03.07.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/87) | As an admin, I want to remove campsite owners that violate app policy. | 5 | H | – | Dean (@EazyDean) | Done |
 | [US 03.08.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/88) | As an admin, I want to review logs of all notifications. | 3 | M | – | Dean (@EazyDean) | Done |
+| [US 03.09.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/145) | As an admin, I want to remove campsite ratings that violate app policy. | 2 | M | – | Fahad (@Fahada-code) | Done |
+| [US 03.10.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/146) | As an admin, I want to remove campsite reviews that violate app policy. | 2 | M | – | Fahad (@Fahada-code) | Done |
 | [US 03.11.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/89) | As an admin, I should be able to be a campsite owner and/or entrant with my admin profile. | 5 | H | – | Unassigned | Done |
 | [US 03.12.01](https://github.com/CMPUT301F26-symbol/symbol-cyber/issues/90) | As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. | 3 | M | – | Dean (@EazyDean) | Todo |
 
 ## Summary
 
-| Actor | Stories | Points | Halfway (½) |
-|-------|---------|--------|-------------|
-| Entrant (US 01) | 26 | 64 | 13 |
-| Campsite Owner (US 02) | 24 | 70 | 16 |
-| Admin (US 03) | 10 | 31 | 1 |
-| **Total** | **60** | **165** | **30** |
+| Actor | Stories | Points | Halfway (½) | Done |
+|-------|---------|--------|-------------|------|
+| Entrant (US 01) | 29 | 74 | 13 | 23 |
+| Campsite Owner (US 02) | 25 | 75 | 16 | 25 |
+| Admin (US 03) | 12 | 35 | 1 | 11 |
+| **Total** | **66** | **184** | **30** | **59** |
