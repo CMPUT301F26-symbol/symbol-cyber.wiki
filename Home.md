@@ -22,6 +22,7 @@ Welcome to our team project wiki. This wiki contains the planning and design del
 ### Project-part feedback and deliverables
 
 - [Project Part 2 Feedback](Project-Part-2-Feedback) - recorded TA feedback, corrections, owners and outstanding follow-ups.
+- [Project Part 3 Feedback](Project-Part-3-Feedback) - checkpoint observations and follow-up actions.
 
 - [[Product-Backlog|Product Backlog]] - GitHub Issues for user stories, acceptance criteria, estimates, risks, and halfway checkpoint planning.
 - | [[UI Mockups]] · [[Storyboards]] · [[US to Screen Traceability]] |  - Annotated screen designs, labelled transitions, and user flows.
