@@ -4,7 +4,7 @@ Welcome to our team project wiki. This wiki contains the planning and design del
 
 **Part 3 checkpoint:** November 6, 2026, at 5:00 PM (America/Edmonton)
 
-**Current weekly record:** [November 2-8](Sprint-2026-11-02) - November 3 lab progress check, all six members and Hanzheng Dai present. Record prepared November 6; formal story acceptance was not reported.
+**Latest sprint record:** [November 17](Sprint-2026-11-17) - the team discussed Part 3 feedback and divided the remaining user stories.
 
 **Historical Sprint 1 lab review:** October 27, 2026
 
@@ -16,7 +16,8 @@ Welcome to our team project wiki. This wiki contains the planning and design del
 ### Weekly sprint planning
 
 - [Sprint Planning and Reviews](Sprint-Planning-and-Reviews) - weekly plans, story owners and lab review records.
-- [November 2-8 sprint and November 3 review](Sprint-2026-11-02) - current dated weekly record.
+- [November 17 sprint](Sprint-2026-11-17) - team meeting, story assignments, and the three-story minimum.
+- [November 2-8 sprint and November 3 review](Sprint-2026-11-02) - weekly plan and lab progress check.
 - [Sprint 1](Sprint-1) - historical October 27 story scope and demo checks.
 
 ### Project-part feedback and deliverables
@@ -120,7 +121,7 @@ All final Part 2 materials must be in the team GitHub repository and wiki by the
 
 ## 7. Sprint Planning and Reviews
 
-Use [Sprint Planning and Reviews](Sprint-Planning-and-Reviews) for the weekly record index, [November 2-8](Sprint-2026-11-02) for this week's stories and November 3 progress check, and [Sprint 1](Sprint-1) for the historical October 27 snapshot. Each story owner supplies their progress and evidence; Dean coordinates the weekly records.
+The [Sprint Planning and Reviews](Sprint-Planning-and-Reviews) index links the [November 17 planning meeting](Sprint-2026-11-17), the [November 2-8 plan and November 3 progress check](Sprint-2026-11-02), and the [October 27 snapshot](Sprint-1). Dean coordinates the records, and each story owner supplies progress and evidence.
 
 ## 8. Project Part 2 Feedback
 

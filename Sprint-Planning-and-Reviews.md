@@ -2,7 +2,7 @@
 
 This page organizes the team's weekly sprint plans and in-lab reviews. Each weekly record identifies its goal, planned user stories, owners, dependencies, progress and follow-up actions.
 
-Project milestone feedback is maintained separately in [Project Part 2 Feedback](https://github.com/CMPUT301F26-symbol/symbol-cyber/wiki/Project-Part-2-Feedback). A project-part deadline does not define or replace a weekly sprint.
+Project milestone feedback is maintained separately in [Project Part 2 Feedback](Project-Part-2-Feedback) and [Project Part 3 Feedback](Project-Part-3-Feedback). A project-part deadline does not define or replace a weekly sprint.
 
 ## Weekly records
 
@@ -10,6 +10,7 @@ Project milestone feedback is maintained separately in [Project Part 2 Feedback]
 | --- | --- | --- |
 | Sprint 1 | [October 27 record](https://github.com/CMPUT301F26-symbol/symbol-cyber/wiki/Sprint-1) | Historical October 27 snapshot; meeting acceptance is recorded only where evidence exists |
 | November 2-8, 2026 | [Weekly plan and review](https://github.com/CMPUT301F26-symbol/symbol-cyber/wiki/Sprint-2026-11-02) | November 3 progress check with all six members and Hanzheng Dai present, confirmed by Dean |
+| November 17, 2026 | [Sprint meeting and assignments](Sprint-2026-11-17) | The six team members discussed Part 3 feedback and divided the remaining stories, with a minimum of three per person. |
 
 The November 2-8 record was prepared November 6 from the team work split, GitHub evidence and Dean's meeting confirmation. It does not claim a plan was saved at the week's start or that the TA formally accepted every listed story. No additional weekly meetings are inferred from missing records.
 
