@@ -3,18 +3,9 @@
 
 ## 1. Overview
 
-Symbol Campsite uses Google Firebase Cloud Firestore, a NoSQL document database, to store and manage application data.
+Symbol Campsite stores all shared app data in Google Firebase Cloud Firestore, a NoSQL document database.
 
-The Firestore data model is based on our project's CRC cards and Kotlin classes.
-
-Currently, four collections have been created:
-
-- `users`
-- `entrant`
-- `campsites`
-- `campsiteOwner`
-
-Additional collections will be added as development progresses.
+This page describes the collections and fields **as the app on `main` actually reads and writes them**. Every field below was taken from the Kotlin repositories and controllers, not from a plan. The class that owns each collection is listed so the code and this page can be checked against each other.
 
 ### Firebase Configuration
 
@@ -28,517 +19,359 @@ Additional collections will be added as development progresses.
 | Android Package | `com.example.code` |
 | Firebase Plan | Spark |
 
-The Android application has been registered with Firebase. The `google-services.json` configuration file and Firebase SDK dependencies have been added to the Android Studio project.
+### Identity
 
-Gradle synchronization has completed successfully.
+- Users are identified by their **device ID** (the Android ID from `rememberDeviceId()` in `DeviceId.kt`). There is no username or password.
+- The device ID is the document ID in `users`, and it is the value stored in every `ownerId`, `entrantId`, `senderId` and `recipientId` field.
+- `MainActivity` still signs in to Firebase Authentication anonymously. Administrator actions are only allowed when the signed-in account's ID token has the custom claim `admin: true` (`FirebaseAdminAuthorization`).
+- Device IDs are not secret, so they should not be treated as secure credentials.
 
 ---
 
 ## 2. Collection Summary
 
-The current Firestore database contains four collections.
+| Collection path | Document ID | Kotlin model | Written / read by | Purpose |
+|---|---|---|---|---|
+| `users` | device ID | `User` | `FirestoreUserRepository`, `FirestoreAdminProfileRepository` | Profiles, roles, notification preference |
+| `campsites` | auto ID | `Campsite` | `CampsiteController`, `FirestoreCampsiteRatingRepository` | Campsite details, owner, rating totals |
+| `campsites/{campsiteId}/reviews` | reservation ID | `CampsiteReview` | `CampsiteReviewRepository` | Public reviews written by entrants after a stay |
+| `lotteries` | auto ID | `Lottery`, `LotteryCampsite` | `FirestoreLotteryRepository`, `SharedLotteryRepository` | Lottery periods, winner count, status, included campsites |
+| `lotteries/{lotteryId}/waitingList` | entrant device ID | `WaitingListEntry` | `FirestoreLotteryRepository` | Entrants who joined a lottery and their draw result |
+| `reservations` | `{lotteryId}_{entrantId}` | `Reservation` | `FirestoreReservationRepository` | Bookings made by lottery winners |
+| `ratings` | reservation ID | `Rating` | `FirestoreCampsiteRatingRepository`, `RatingController` | 1–5 star ratings, one per stay |
+| `reviews` | — | `Review` | `ReviewController` (admin, read and delete only) | See [Known gaps](#9-known-gaps) |
+| `notifications` | auto ID | `AppNotification` | `FirestoreNotificationRepository`, `FirestoreAdminLogs` | Lottery results and owner messages to waitlists |
+| `messages` | auto ID | `Message` | `FirestoreMessageRepository` | Messages between an owner and an entrant about a reservation |
+| `reservationMessages` | — | — | `FirestoreAdminLogs` (read only) | See [Known gaps](#9-known-gaps) |
 
-| Collection | Document ID | Kotlin Class | Purpose |
-|---|---|---|---|
-| `users` | `user_001` | User | Stores user profiles, roles, and notification preferences |
-| `entrant` | `entrant_001` | Entrant | Stores entrant references and participation information |
-| `campsites` | `camp_001` | Campsite | Stores campsite details, location, and ownership |
-| `campsiteOwner` | `owner_001` | CampsiteOwner | Connects campsite owners with their user accounts and campsites |
-
-Each collection contains documents with fields corresponding to the responsibilities defined in our CRC cards.
-
-The collections currently contain sample data for testing and development.
-
----
-
-## 3. Users Collection
-
-**Collection Path:** `users/{userId}`
-
-**Associated Kotlin Class:** `User.kt`
-
-The `users` collection stores user profile information, notification settings, and application roles.
-
-### 3.1 Fields
-
-| Field | Firestore Type | Description |
-|---|---|---|
-| `deviceId` | string | Identifier associated with the user's device |
-| `name` | string | User's full name |
-| `email` | string | User's email address |
-| `phoneNumber` | string | User's phone number |
-| `profilePhotoUrl` | string or null | Optional profile image URL |
-| `notificationsEnabled` | boolean | Notification opt-in or opt-out preference |
-| `roles` | array of strings | Application roles assigned to the user |
-
-### 3.2 Example Document
-
-**Document ID:** `user_001`
-
-    {
-      "deviceId": "device_001",
-      "name": "Test User",
-      "email": "test@example.com",
-      "phoneNumber": "1234567890",
-      "profilePhotoUrl": null,
-      "notificationsEnabled": true,
-      "roles": ["ENTRANT"]
-    }
-
-### 3.3 Supported Roles
-
-The Kotlin `UserRole` enum defines three roles:
-
-- `ENTRANT`
-- `CAMPSITE_OWNER`
-- `ADMIN`
-
-A user may hold multiple roles.
-
-The `canUseRole()` method allows administrators to access entrant, campsite-owner, and administrator functionality.
-
-### 3.4 CRC Responsibilities
-
-The User class is responsible for:
-
-- Updating and managing personal information.
-- Managing profile image references.
-- Managing notification opt-in and opt-out preferences.
-- Maintaining user roles.
-- Checking whether a user can access a particular application role.
-- Supporting profile-related functionality.
-
-The current Kotlin class contains methods such as `updateProfile()`, `updateNotificationPreference()`, and `canUseRole()`.
-
-Profile deletion and device identification functionality will require additional implementation.
+The old `entrant` and `campsiteOwner` collections from the first version of this page are **no longer used** by the app. A user's roles are stored on their `users` document instead.
 
 ---
 
-## 4. Entrant Collection
+## 3. Users
 
-**Collection Path:** `entrant/{entrantId}`
+**Path:** `users/{deviceId}` · **Model:** `User.kt` · **Repository:** `FirestoreUserRepository` (`data/UserRepository.kt`)
 
-**Associated Kotlin Class:** `Entrant.kt`
+A profile is created the first time a device opens the app (`createUser`), with the `ENTRANT` role. The entrant can edit their name, email, phone and notification preference (`updateUser`).
 
-The `entrant` collection stores references associated with users participating as entrants in campsite lotteries and reservations.
-
-The Entrant class references an existing User object.
-
-### 4.1 Fields
-
-| Field | Firestore Type | Description |
+| Field | Type | Description |
 |---|---|---|
-| `userId` | string | References the corresponding user document |
-| `deviceId` | string | Identifier associated with the entrant's device |
-| `joinedLotteryIds` | array of strings | References lotteries joined by the entrant |
-| `reservationIds` | array of strings | References reservations associated with the entrant |
+| `deviceId` | string | Same as the document ID |
+| `name` | string | Display name |
+| `email` | string | Email address |
+| `phoneNumber` | string | Phone number |
+| `profilePhotoUrl` | string or null | Optional profile image link |
+| `notificationsEnabled` | boolean | `false` means the user opted out. Checked before any notification is saved for them |
+| `roles` | array of strings | Any of `ENTRANT`, `CAMPSITE_OWNER`, `ADMIN` (the `UserRole` enum). Defaults to `ENTRANT` |
+| `isActive` | boolean (optional) | Set to `false` when an admin removes the profile |
+| `deletedAt` | timestamp (optional) | Server time the admin removed the profile |
+| `ownerRevokedAt` | timestamp (optional) | Server time an admin removed the `CAMPSITE_OWNER` role |
 
-### 4.2 Example Document
+A profile counts as removed when `isActive == false` or `deletedAt` is set. Removed profiles are hidden from the admin list and cannot sign back in, rate or review.
 
-**Document ID:** `entrant_001`
-
-    {
-      "userId": "user_001",
-      "deviceId": "device_001",
-      "joinedLotteryIds": [],
-      "reservationIds": []
-    }
-
-### 4.3 Relationships
-
-The `userId` field references the corresponding document in the `users` collection.
-
-For example:
-
-    entrant/entrant_001
-        |
-        +-- userId: user_001
-                    |
-                    +-- users/user_001
-
-The `joinedLotteryIds` and `reservationIds` fields are planned references to lottery and reservation documents.
-
-These arrays are additional persistence fields. They are not explicitly declared as properties in the current Entrant Kotlin class.
-
-### 4.4 CRC Responsibilities
-
-The Entrant class is responsible for:
-
-- Searching for campsites by name.
-- Filtering campsites by location, dates, and guest count.
-- Viewing campsite summaries and detailed information.
-- Joining and leaving lottery waiting lists.
-- Viewing campsite options after winning a lottery.
-- Viewing available reservation dates.
-- Accepting or declining lottery booking opportunities.
-- Making campsite reservations.
-- Viewing active and past reservations.
-- Cancelling existing reservations.
-- Viewing campsite details through QR codes.
-- Submitting campsite ratings.
-
-The current Kotlin class defines the methods for these responsibilities. Most implementations are commented out until the corresponding classes and data sources are integrated.
+```json
+{
+  "deviceId": "owner-device-7f3a",
+  "name": "Jordan Lee",
+  "email": "jordan.lee@example.com",
+  "phoneNumber": "780-555-0142",
+  "profilePhotoUrl": null,
+  "notificationsEnabled": true,
+  "roles": ["ENTRANT", "CAMPSITE_OWNER"]
+}
+```
 
 ---
 
-## 5. Campsites Collection
+## 4. Campsites
 
-**Collection Path:** `campsites/{campsiteId}`
+**Path:** `campsites/{campsiteId}` · **Model:** `Campsite.kt` · **Controller:** `CampsiteController` (mapping in `CampsiteDocumentMapper.kt`)
 
-**Associated Kotlin Class:** `Campsite.kt`
-
-The `campsites` collection stores campsite information registered by campsite owners.
-
-### 5.1 Fields Currently Stored in Firestore
-
-| Field | Firestore Type | Description |
+| Field | Type | Description |
 |---|---|---|
-| `id` | string | Unique campsite identifier |
-| `ownerId` | string | Identifier of the campsite owner |
+| `id` | string | Same as the document ID |
+| `ownerId` | string | Owner's device ID |
 | `name` | string | Campsite name |
-| `description` | string | Campsite description |
-| `location` | geopoint | Geographic coordinates |
+| `location` | string | Readable location, for example `"Banff, AB"` |
+| `description` | string | Description and amenities |
 | `maxOccupancy` | int64 | Maximum number of guests |
-| `amenities` | array of strings | Available campsite amenities |
-| `tags` | array of strings | Campsite categories |
-| `lotteryId` | string | Associated lottery identifier |
-| `averageRating` | double | Average campsite rating |
-| `ratingCount` | int64 | Total number of ratings |
-| `imageIds` | array of strings | References to campsite images |
+| `latitude` | double | Map latitude, -90 to 90 |
+| `longitude` | double | Map longitude, -180 to 180 |
+| `imageUrl` | string or null | Optional promotional image link. An admin can clear it |
+| `tags` | array of strings | Categories such as `"Lake"` |
+| `price` | double or null | Optional price per night |
+| `currency` | string or null | Currency of `price`, for example `"CAD"` |
+| `rules` | string | Campsite rules a winner must accept before reserving |
+| `cancellationPolicy` | string | Cancellation policy text |
+| `rating` | double or null | Average star rating. Kept up to date by the rating repository |
+| `ratingSum` | int64 | Sum of all scores in `ratings` for this campsite |
+| `ratingCount` | int64 | Number of ratings for this campsite |
 
-### 5.2 Example Document
+**Who writes what**
 
-**Document ID:** `camp_001`
+- Owner registers a campsite: `addCampsite` creates the document with an auto ID and saves every `Campsite` field.
+- Owner edits a campsite: `updateCampsite` updates every field except `id`, `ownerId` and the rating fields.
+- Admin removes a campsite: `removeCampsite` deletes the document.
+- Admin removes an image: `removeCampsiteImage` sets `imageUrl` to null, in a transaction that checks the image has not changed.
+- Entrant rates a stay, or an admin removes a rating: `ratingSum`, `ratingCount` and `rating` are recalculated in the same transaction.
 
-    {
-      "id": "camp_001",
-      "ownerId": "device_002",
-      "name": "Test Campsite",
-      "description": "Campsite near a lake",
-      "location": {
-        "latitude": 53.5461,
-        "longitude": -113.4938
-      },
-      "maxOccupancy": 6,
-      "amenities": ["Parking", "Fire Pit"],
-      "tags": ["Lake", "Family"],
-      "lotteryId": "lottery_001",
-      "averageRating": 0.0,
-      "ratingCount": 0,
-      "imageIds": []
-    }
+**Older fields:** the mapper can still read early test documents that used a GeoPoint `location`, `amenities`, `maximumOccupancy`, `averageRating` or `pricePerNight`. New documents do not use them, and `averageRating` is deleted the next time a rating changes.
 
-The location object above illustrates the coordinates. The actual Firestore field uses the native GeoPoint data type.
+```json
+{
+  "id": "kX29fLq8",
+  "ownerId": "owner-device-7f3a",
+  "name": "Lake Louise Site 12",
+  "location": "Banff, AB",
+  "description": "Lakeside site with a fire pit and picnic table",
+  "maxOccupancy": 6,
+  "latitude": 51.4254,
+  "longitude": -116.1773,
+  "imageUrl": "https://example.com/lake-louise-12.jpg",
+  "tags": ["Lake", "Family"],
+  "price": 45.0,
+  "currency": "CAD",
+  "rules": "Quiet hours 10 pm to 7 am.",
+  "cancellationPolicy": "Free cancellation up to 7 days before arrival.",
+  "rating": 4.5,
+  "ratingSum": 9,
+  "ratingCount": 2
+}
+```
 
-The `lottery_001` value is currently a placeholder. The corresponding lottery document has not yet been created.
+### 4.1 Campsite reviews (subcollection)
 
-### 5.3 Alignment With Campsite.kt
+**Path:** `campsites/{campsiteId}/reviews/{reservationId}` · **Model:** `CampsiteReview.kt` · **Repository:** `CampsiteReviewRepository`
 
-The Kotlin Campsite class was added after the initial Firestore document was created.
+An entrant can post one review per completed stay. The repository checks in a transaction that the reservation belongs to the entrant, is for this campsite, is `ACTIVE` and has ended.
 
-The Kotlin class contains the following properties:
-
-| Kotlin Property | Kotlin Type | Expected Firestore Type |
+| Field | Type | Description |
 |---|---|---|
-| `id` | String | string |
-| `ownerId` | String | string |
-| `name` | String | string |
-| `location` | String | string |
-| `description` | String | string |
-| `maximumOccupancy` | Int | int64 |
-| `latitude` | Double | double |
-| `longitude` | Double | double |
-| `tags` | Set<String> | array of strings |
+| `authorName` | string | Entrant's name at the time of posting |
+| `body` | string | Review text, 1 to 1000 characters |
+| `createdAt` | timestamp | Server time the review was posted |
 
-The existing Firestore document requires the following updates:
+---
 
-| Existing Firestore Field | Required Update |
+## 5. Lotteries
+
+**Path:** `lotteries/{lotteryId}` · **Model:** `Lottery.kt` · **Repositories:** `FirestoreLotteryRepository`, `SharedLotteryRepository`
+
+| Field | Type | Description |
+|---|---|---|
+| `campsiteId` | string | First (main) campsite in the lottery |
+| `campsiteName` | string | Name of that campsite |
+| `ownerId` | string | Device ID of the owner who created the lottery |
+| `registrationStart` | int64 | Registration opens (epoch milliseconds) |
+| `registrationEnd` | int64 | Registration closes; the draw runs after this |
+| `bookingStart` | int64 | First day winners can book |
+| `bookingEnd` | int64 | Last day winners can book |
+| `winnerCount` | int64 | Number of winners to draw |
+| `waitlistCapacity` | int64 (optional) | Maximum waiting list size. Missing means no limit |
+| `waitingListCount` | int64 | Number of entrants on the waiting list, kept with `FieldValue.increment` |
+| `status` | string | `OPEN` or `DRAWN` |
+| `drawnAt` | int64 (optional) | When the draw ran |
+| `campsites` | array of maps `{id, name}` | Every campsite in a multi-campsite lottery. Empty or missing for a single campsite |
+
+**Multiple and shared campsites**
+
+- An owner can include several of their own campsites when creating a lottery. Each one's ownership is checked in the create transaction.
+- Other owners can add or remove **their own** campsites in a shared lottery (`SharedLotteryRepository`). Only `campsiteId`, `campsiteName` and `campsites` change; the dates and waiting list are left alone. Changes are locked once entrants have joined or registration has closed.
+- When the creator edits the lottery, campsites added by other owners are kept.
+
+```json
+{
+  "campsiteId": "kX29fLq8",
+  "campsiteName": "Lake Louise Site 12",
+  "ownerId": "owner-device-7f3a",
+  "registrationStart": 1767225600000,
+  "registrationEnd": 1767830400000,
+  "bookingStart": 1782864000000,
+  "bookingEnd": 1785456000000,
+  "winnerCount": 2,
+  "waitlistCapacity": 20,
+  "waitingListCount": 5,
+  "status": "OPEN",
+  "campsites": [
+    { "id": "kX29fLq8", "name": "Lake Louise Site 12" },
+    { "id": "pQ71mZr3", "name": "Two Jack Lakeside 4" }
+  ]
+}
+```
+
+### 5.1 Waiting list (subcollection)
+
+**Path:** `lotteries/{lotteryId}/waitingList/{entrantId}` · **Model:** `WaitingListEntry.kt`
+
+Using the entrant's device ID as the document ID stops anyone joining the same lottery twice.
+
+| Field | Type | Description |
+|---|---|---|
+| `entrantName` | string | Entrant's name when they joined |
+| `joinedAt` | int64 | When they joined (epoch milliseconds) |
+| `status` | string | `WAITING`, then `WON` or `NOT_SELECTED` after the draw |
+
+The automatic draw (`completeDraw`) sets the lottery to `DRAWN` and updates every entry's status in one transaction, so a draw cannot run twice.
+
+---
+
+## 6. Reservations
+
+**Path:** `reservations/{lotteryId}_{entrantId}` · **Model:** `Reservation.kt` · **Repository:** `FirestoreReservationRepository`
+
+The document ID is built from the lottery and the winner, so each winner can only hold one reservation per lottery.
+
+| Field | Type | Description |
+|---|---|---|
+| `lotteryId` | string | Lottery the entrant won |
+| `campsiteId` | string | Reserved campsite |
+| `campsiteName` | string | Name of that campsite |
+| `entrantId` | string | Entrant's device ID |
+| `entrantName` | string | Entrant's name |
+| `ownerId` | string | Campsite owner's device ID |
+| `startDate` | int64 | First night (epoch milliseconds) |
+| `endDate` | int64 | Last day of the stay |
+| `status` | string | `ACTIVE`, `REJECTED` or `CANCELLED` |
+| `rejectionReason` | string | Owner's reason when `REJECTED` |
+| `createdAt` | int64 | When the reservation was made |
+| `rulesAccepted` | boolean | The entrant confirmed the campsite rules and policies |
+
+Past reservations are `ACTIVE` reservations whose `endDate` has passed. They are worked out in the app, not stored as a separate status.
+
+---
+
+## 7. Ratings
+
+**Path:** `ratings/{reservationId}` · **Model:** `Rating.kt` · **Repository:** `FirestoreCampsiteRatingRepository`; admin list in `RatingController`
+
+An entrant can give one rating per completed stay, and can change it later. The document ID is the reservation ID, so a stay can never be rated twice.
+
+| Field | Type | Description |
+|---|---|---|
+| `entrantId` | string | Entrant's device ID |
+| `campsiteId` | string | Rated campsite |
+| `reservationId` | string | The stay being rated |
+| `score` | int64 | 1 to 5 stars |
+
+Saving or removing a rating updates `ratingSum`, `ratingCount` and `rating` on the campsite in the **same transaction**, so the average shown on the campsite always matches the `ratings` collection. An admin can remove a rating that breaks app policy.
+
+---
+
+## 8. Notifications and Messages
+
+### 8.1 Notifications
+
+**Path:** `notifications/{notificationId}` · **Model:** `AppNotification.kt` · **Repository:** `FirestoreNotificationRepository`
+
+| Field | Type | Description |
+|---|---|---|
+| `id` | string | Same as the document ID |
+| `recipientId` | string | Entrant's device ID |
+| `senderId` | string | Owner's device ID, or empty for system messages |
+| `lotteryId` | string | Related lottery |
+| `campsiteName` | string | Related campsite |
+| `type` | string | `WAITLIST_MESSAGE`, `LOTTERY_WON` or `LOTTERY_NOT_SELECTED` |
+| `title` | string | Short title |
+| `message` | string | Body text |
+| `createdAt` | int64 | When it was sent |
+
+Before saving, the repository checks the recipient's `notificationsEnabled`. Nothing is saved for users who opted out. Owners see their sent notifications by `senderId`, and admins read the whole collection as a log.
+
+### 8.2 Messages
+
+**Path:** `messages/{messageId}` · **Model:** `Message.kt` · **Repository:** `FirestoreMessageRepository`
+
+| Field | Type | Description |
+|---|---|---|
+| `reservationId` | string | Reservation the conversation is about |
+| `campsiteName` | string | Campsite name |
+| `senderId` | string | Sender's device ID |
+| `senderName` | string | Sender's name |
+| `recipientId` | string | Recipient's device ID |
+| `fromOwner` | boolean | `true` when the owner sent it |
+| `text` | string | Message text |
+| `sentAt` | int64 | When it was sent |
+
+A conversation is loaded with `whereEqualTo("reservationId", …)`.
+
+---
+
+## 9. Known Gaps
+
+These were found while checking this page against the code on `main` (November 30, 2026) and still need to be fixed in the code.
+
+| Gap | Effect |
 |---|---|
-| `location` (geopoint) | Replace with a string describing the location |
-| `maxOccupancy` | Rename to `maximumOccupancy` |
-| `latitude` | Add as double |
-| `longitude` | Add as double |
-
-These updates are required before implementing direct mapping between Firestore data and the current Campsite class.
-
-Additional fields such as amenities, images, lottery IDs, and rating summaries can be retained if the application requires them.
-
-### 5.4 CRC Responsibilities
-
-The Campsite class is responsible for:
-
-- Storing campsite names, descriptions, and locations.
-- Maintaining maximum occupancy information.
-- Storing geographic coordinates.
-- Supporting campsite searches.
-- Supporting filtering by location and guest count.
-- Checking campsite availability.
-- Maintaining associated lottery references.
-- Managing optional campsite images.
-- Maintaining campsite ratings.
-- Calculating average ratings.
-
-The class currently includes methods such as `updateDetails()`, `matchesSearch()`, and `matchesFilters()`.
-
-Lottery, image, rating, and availability schedule functionality will be connected when the corresponding classes are implemented.
+| Entrant reviews are saved to `campsites/{campsiteId}/reviews` with `authorName` / `body` / `createdAt`. The admin review screen (`ReviewController`) reads a top-level `reviews` collection with `entrantId` / `campsiteId` / `text`, which nothing writes. | The admin cannot see or remove reviews entrants actually post. |
+| Reservation messages are saved to `messages` with `senderId` / `recipientId` / `text` / `sentAt`. The admin message log (`FirestoreAdminLogs.reservationMessages`) reads a `reservationMessages` collection with `ownerId` / `entrantId` / `message` / `createdAt`, which nothing writes. | The admin message log is always empty. |
+| Removing a profile overwrites the `users` document with only `deviceId`, `isActive` and `deletedAt`. | The removed user's name, email and roles are cleared (works as a soft delete, but the data is gone). |
+| Removing a campsite does not remove its lotteries, reservations, ratings or reviews. | Those documents stay in Firestore and point at a missing campsite. |
+| There are no Firestore Security Rules in the repository. | Access checks happen in the app only. |
 
 ---
 
-## 6. CampsiteOwner Collection
+## 10. Collection Relationships
 
-**Collection Path:** `campsiteOwner/{ownerId}`
+Firestore has no foreign keys. Documents point to each other through stored IDs, and the app keeps them consistent, mostly inside transactions.
 
-**Associated Kotlin Class:** `CampsiteOwner` in `campsiteOwner.kt`
+```
+users/{deviceId}
+  ▲  ▲  ▲
+  │  │  └── campsites.ownerId, lotteries.ownerId, reservations.ownerId
+  │  └───── waitingList doc ID, reservations.entrantId, ratings.entrantId
+  └──────── notifications.recipientId / senderId, messages.senderId / recipientId
 
-The `campsiteOwner` collection stores references linking campsite owners to their user accounts and managed campsites.
+campsites/{campsiteId}
+  ├── reviews/{reservationId}
+  ▲
+  └── lotteries.campsiteId and lotteries.campsites[].id,
+      reservations.campsiteId, ratings.campsiteId
 
-### 6.1 Fields
+lotteries/{lotteryId}
+  ├── waitingList/{entrantId}
+  ▲
+  └── reservations.lotteryId, notifications.lotteryId
 
-| Field | Firestore Type | Description |
+reservations/{lotteryId_entrantId}
+  ▲
+  └── ratings doc ID, campsite reviews doc ID, messages.reservationId
+```
+
+| Source | Field | Points to |
 |---|---|---|
-| `userId` | string | References the corresponding user document |
-| `deviceId` | string | Identifier associated with the owner's device |
-| `campsiteIds` | array of strings | References campsites registered by the owner |
-| `lotteryIds` | array of strings | References lotteries managed by the owner |
-
-### 6.2 Example Document
-
-**Document ID:** `owner_001`
-
-    {
-      "userId": "user_002",
-      "deviceId": "device_002",
-      "campsiteIds": ["camp_001"],
-      "lotteryIds": []
-    }
-
-### 6.3 Relationships
-
-The `userId` field references the owner's profile in the `users` collection.
-
-The `campsiteIds` array contains identifiers of campsites associated with that owner.
-
-For example:
-
-    campsiteOwner/owner_001
-        |
-        +-- userId: user_002
-        |       |
-        |       +-- users/user_002
-        |
-        +-- campsiteIds
-                |
-                +-- camp_001
-                        |
-                        +-- campsites/camp_001
-
-The `lotteryIds` array will reference lottery documents once those are implemented.
-
-The `campsiteIds` and `lotteryIds` arrays are additional persistence fields and are not directly declared as properties in the current Kotlin class.
-
-### 6.4 CRC Responsibilities
-
-The CampsiteOwner class is responsible for:
-
-- Registering new campsites.
-- Updating existing campsite information.
-- Viewing owned campsites.
-- Creating campsite lotteries.
-- Updating lottery information.
-- Setting the number of lottery winners.
-- Setting optional waiting-list capacity.
-- Viewing active, past, and cancelled reservations.
-- Rejecting reservations.
-- Sending notifications to lottery waiting-list entrants.
-- Maintaining notification history.
-- Messaging entrants about reservations.
-
-The Kotlin class requires the associated user to have access to the `CAMPSITE_OWNER` role.
-
-Most methods currently contain commented-out implementations until the corresponding application components are completed.
+| `campsites` | `ownerId` | `users` |
+| `lotteries` | `ownerId` | `users` |
+| `lotteries` | `campsiteId`, `campsites[].id` | `campsites` |
+| `lotteries/…/waitingList` | document ID | `users` |
+| `reservations` | `lotteryId` / `campsiteId` / `entrantId` / `ownerId` | `lotteries` / `campsites` / `users` / `users` |
+| `ratings` | document ID = `reservationId`, `campsiteId`, `entrantId` | `reservations`, `campsites`, `users` |
+| `campsites/…/reviews` | document ID | `reservations` |
+| `notifications` | `recipientId`, `senderId`, `lotteryId` | `users`, `users`, `lotteries` |
+| `messages` | `reservationId`, `senderId`, `recipientId` | `reservations`, `users`, `users` |
 
 ---
 
-## 7. Collection Relationships
+## 11. Kotlin and Firestore Type Mapping
 
-Firestore does not use traditional relational database foreign keys.
-
-Instead, documents reference other documents through stored identifiers.
-
-### 7.1 Current Database Structure
-
-    Cloud Firestore
-    |
-    +-- users
-    |   |
-    |   +-- user_001
-    |   |   +-- deviceId: device_001
-    |   |   +-- roles: [ENTRANT]
-    |   |
-    |   +-- user_002
-    |       +-- deviceId: device_002
-    |       +-- roles: [CAMPSITE_OWNER]
-    |
-    +-- entrant
-    |   |
-    |   +-- entrant_001
-    |       +-- userId: user_001
-    |       +-- deviceId: device_001
-    |       +-- joinedLotteryIds: []
-    |       +-- reservationIds: []
-    |
-    +-- campsites
-    |   |
-    |   +-- camp_001
-    |       +-- ownerId: device_002
-    |       +-- name: Test Campsite
-    |
-    +-- campsiteOwner
-        |
-        +-- owner_001
-            +-- userId: user_002
-            +-- deviceId: device_002
-            +-- campsiteIds: [camp_001]
-            +-- lotteryIds: []
-
-### 7.2 Relationship Summary
-
-| Source Collection | Field | Related Collection | Relationship |
-|---|---|---|---|
-| `entrant` | `userId` | `users` | Entrant belongs to a user |
-| `campsiteOwner` | `userId` | `users` | Campsite owner belongs to a user |
-| `campsiteOwner` | `campsiteIds` | `campsites` | Owner manages campsites |
-| `campsites` | `ownerId` | `users` | Campsite owner identified through deviceId |
-| `entrant` | `joinedLotteryIds` | Future lotteries collection | Entrant joins lotteries |
-| `entrant` | `reservationIds` | Future reservations collection | Entrant makes reservations |
-| `campsiteOwner` | `lotteryIds` | Future lotteries collection | Owner manages lotteries |
-
-Firestore does not automatically enforce these references. The application is responsible for maintaining consistency between related documents.
-
-The current Kotlin design uses device identifiers for some user relationships. These identifiers should not be treated as secure authentication credentials.
-
----
-
-## 8. Kotlin and Firestore Data Type Mapping
-
-Firestore supports strings, numbers, booleans, arrays, maps, timestamps, geographic coordinates, and other data types.
-
-The current project uses the following mappings:
-
-| Kotlin Type | Firestore Type | Example |
+| Kotlin type | Firestore type | Example |
 |---|---|---|
-| `String` | string | `"Test Campsite"` |
+| `String` | string | `"Lake Louise Site 12"` |
 | `Int` | int64 | `6` |
-| `Double` | double | `53.5461` |
+| `Long` (dates and times) | int64, epoch milliseconds | `1767225600000` |
+| `Double` | double | `51.4254` |
 | `Boolean` | boolean | `true` |
-| `Set<String>` | array | `["Lake", "Family"]` |
-| `Set<UserRole>` | array | `["ENTRANT"]` |
-| `String?` | string or null | `null` |
+| `String?`, `Double?`, `Int?` | value or null / missing | `null` |
+| `List<String>` | array | `["Lake", "Family"]` |
+| `List<LotteryCampsite>` | array of maps | `[{"id": "kX29fLq8", "name": "Lake Louise Site 12"}]` |
+| `Set<UserRole>` | array of strings | `["ENTRANT"]` |
+| server time | timestamp | `FieldValue.serverTimestamp()` (`deletedAt`, review `createdAt`) |
 
-### Data Conversion
-
-Firestore stores arrays, while some Kotlin classes use sets.
-
-When reading Firestore documents, arrays must be converted into sets where required.
-
-For example, the Firestore value:
-
-    ["Lake", "Family"]
-
-Corresponds to the Kotlin value:
-
-    setOf("Lake", "Family")
-
-The `UserRole` enum values are stored as strings and must be converted back to their corresponding enum values when loading user data.
-
-Consistent field names and data types are important for reliable mapping between Firestore documents and Kotlin objects.
+- Most dates are stored as `Long` epoch milliseconds, not Firestore timestamps. Only server-set times (`deletedAt`, `ownerRevokedAt`, review `createdAt`) use timestamps.
+- Every mapper gives missing fields a safe default, so an incomplete test document does not crash the app.
+- `UserRole` values are stored as their names and turned back into the enum when a user is loaded. Unknown names are ignored.
 
 ---
 
-## 9. Firebase Integration Status
+**Project:** Symbol Campsite · **Firebase Project:** `symbol-campsite` · **Android Package:** `com.example.code`
 
-### 9.1 Completed
-
-The following setup tasks have been completed:
-
-- Created the Firebase project using a personal Google account.
-- Created a Cloud Firestore database using Standard edition.
-- Selected Toronto, Canada, as the database location.
-- Created the initial four Firestore collections.
-- Added sample documents to the collections.
-- Registered the Android application with package name `com.example.code`.
-- Downloaded and added `google-services.json` to the Android app module.
-- Added the Google Services Gradle plugin.
-- Added Firebase BoM and Cloud Firestore SDK dependencies.
-- Successfully synchronized Gradle in Android Studio.
-- Created the Firestore Data Model GitHub Wiki page.
-
-### 9.2 Pending: Firestore Read/Write Verification
-
-The Android application has been configured to use Firebase. However, a successful application-level Firestore read and write has not yet been demonstrated.
-
-The planned test will:
-
-1. Read the existing `users/user_001` document from Firestore.
-2. Write or update test data from the Android application.
-3. Verify the result through Android Studio Logcat.
-4. Confirm the updated data appears in Firebase Console.
-5. Confirm that the data persists after restarting the application.
-
-Creating or editing documents manually in Firebase Console does not demonstrate an application-level Firestore read/write operation.
-
-The read/write test must be completed to satisfy the T2 technical integration requirement.
-
----
-
-## 10. Future Development
-
-The current Firestore implementation covers four collections corresponding to the User, Entrant, Campsite, and CampsiteOwner classes.
-
-As additional classes are developed, the database will be expanded.
-
-### 10.1 Planned Collections
-
-| Planned Collection | Purpose |
-|---|---|
-| `lotteries` | Manage campsite lottery registration, winner selection, and booking periods |
-| `waitingLists` | Track entrants registered for lotteries |
-| `reservations` | Store campsite bookings and reservation status |
-| `ratings` | Store campsite ratings submitted by entrants |
-| `notifications` | Store lottery and reservation notifications |
-| `messages` | Store communication between campsite owners and entrants |
-| `availabilitySchedules` | Track campsite booking availability |
-| `images` | Store references and metadata for uploaded images |
-
-These collections will be finalized after the corresponding Kotlin classes and CRC responsibilities are reviewed.
-
-### 10.2 Planned Improvements
-
-Future database development will include:
-
-- Implementing Firestore repository classes for reading and writing data.
-- Mapping Firestore documents to Kotlin objects.
-- Updating existing Firestore fields to match finalized Kotlin classes.
-- Maintaining consistent references between related collections.
-- Implementing Firebase Authentication or an appropriate authentication mechanism.
-- Configuring Firestore Security Rules.
-- Protecting owner and administrator operations.
-- Implementing lottery registration and winner selection.
-- Implementing reservation availability checks.
-- Testing database persistence and error handling.
-
-The current database contains sample records for development purposes.
-
-Before real user information is stored, the application will require appropriate authentication, authorization, and database access restrictions.
-
----
-
-**Project:** Symbol Campsite
-
-**Firebase Project:** `symbol-campsite`
-
-**Current Firestore Collections:** 4
-
-**Android Package:** `com.example.code`
-
-**Last Updated:** October 27, 2026
+**Last Updated:** November 30, 2026, checked against `main`.
